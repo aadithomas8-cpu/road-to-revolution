@@ -1,0 +1,69 @@
+{
+ "text_assets": {
+  "sceneId": "john_locke_intro",
+  "lines": [
+    {
+      "speaker": "John Locke",
+      "text": "Hey there! What's your name?"
+    },
+    {
+      "speaker": "{player_name}",
+      "text": "You can call me {player_name}."
+    },
+    {
+      "speaker": "{player_name}",
+      "text": "Where am I?"
+    },
+    {
+      "speaker": "John Locke",
+      "text": "Right now, we're in a video game set in the 1750's."
+    },
+    {
+      "speaker": "John Locke",
+      "text": "I'm the guy who has to explain the game to you."
+    },
+    {
+      "speaker": "{player_name}",
+      "text": "How do I play?"
+    },
+    {
+      "speaker": "John Locke",
+      "text": "The goal of the game is to collect all the pieces of the Declaration of Independence."
+    },
+    {
+      "speaker": "John Locke",
+      "text": "You can move around using the arrow keys or WASD."
+    },
+    {
+      "speaker": "John Locke",
+      "text": "When you get close to me, you can talk to me and the others by pressing the space bar."
+    },
+    {
+      "speaker": "John Locke",
+      "text": "Good luck!"
+    }
+  ]
+}
+,"img_assets": {
+    "dirt_image" :
+        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png" ,
+         0 , 0 , 192 , 194],
+
+    "water_image" :
+    ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Terrain/Tileset/Water Background color.png",
+     0,0,40,40],
+
+    "player_image" :
+        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Idle.png" ,
+         0 , 0 , 87 , 87] ,
+
+    "locke_image" :
+        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Units/Purple Units/Monk/Idle.png" ,
+         0 , 0 , 80 , 80] ,
+
+    "washington_image" :
+        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Units/Blue Units/Warrior/Warrior_Idle.png" ,
+         0 , 0 , 80 , 66]
+   
+}
+}
