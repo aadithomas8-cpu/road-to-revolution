@@ -2,6 +2,10 @@
 
 A Pygame game packaged for the web with Pygbag.
 
+## Play online
+
+**[Click here to play Road to Revolution](https://aadithomas8-cpu.github.io/road-to-revolution/)**
+
 ## Run locally
 
 ```bash
