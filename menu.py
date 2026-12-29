@@ -1,84 +1,73 @@
-import sys
 import pygame
-import pygame_widgets
-from pygame_widgets.button import Button
-from pygame_widgets.textbox import TextBox
+import asyncio
 
 def quit_game() :
-    pygame.quit ( )
-    sys.exit ( )
-def start_menu(screen) :
-    started = False
-    title_font = pygame.font.Font(None,24)
+    return
 
-    def start_game() :
-        play_button.hide ( )
-        quit_button.hide ( )
-        nonlocal started 
-        started = True
+async def start_menu(screen) :
+    title_font = pygame.font.Font(None, 36)
+    button_font = pygame.font.Font(None, 28)
+    play_rect = pygame.Rect(130, 140, 140, 50)
+    quit_rect = pygame.Rect(130, 230, 140, 50)
 
-
-    play_button = Button (
-        screen , 150 , 140 , 140 , 50 ,
-        text='Play Game' ,
-        font=title_font ,
-        fontSize=20 ,
-        margin=20 ,
-        inactiveColour=(106 , 90 , 205) ,  # slateblue RGB
-        hoverColour=(255 , 218 , 3) ,  # sunflower RGB
-        pressedColour=(0 , 255 , 0) ,  # red RGB
-        onClick=start_game
-    )
-
-    quit_button = Button (
-        screen , 150 , 230 , 140 , 50 ,
-        text='Quit Game' ,
-        font=title_font ,
-        fontSize=20 ,
-        margin=20 ,
-        inactiveColour=(106 , 90 , 205) ,
-        hoverColour=(255 , 218 , 3) ,
-        pressedColour=(255 , 0 , 0) ,
-        onClick=quit_game
-    )
-    while not started :
+    while True:
         events = pygame.event.get ( )
         for event in events :
             if event.type == pygame.QUIT :
-                quit_game ( )
+                return False
+            if event.type in (pygame.MOUSEBUTTONDOWN, pygame.FINGERDOWN):
+                if event.type == pygame.MOUSEBUTTONDOWN:
+                    position = event.pos
+                else:
+                    position = (
+                        int(event.x * screen.get_width()),
+                        int(event.y * screen.get_height()),
+                    )
+                if play_rect.collidepoint(position):
+                    return True
+                if quit_rect.collidepoint(position):
+                    return False
 
         screen.fill ( (0 , 0 , 0) )
+        title = title_font.render("Road to Revolution", True, (255, 255, 255))
+        screen.blit(title, title.get_rect(center=(200, 90)))
+        pygame.draw.rect(screen, (106, 90, 205), play_rect)
+        pygame.draw.rect(screen, (106, 90, 205), quit_rect)
+        screen.blit(button_font.render("Play Game", True, (255, 255, 255)),
+                    button_font.render("Play Game", True, (255, 255, 255)).get_rect(center=play_rect.center))
+        screen.blit(button_font.render("Quit Game", True, (255, 255, 255)),
+                    button_font.render("Quit Game", True, (255, 255, 255)).get_rect(center=quit_rect.center))
+        pygame.display.flip ( )
+        await asyncio.sleep(0)
 
-        # 3. Let pygame_widgets draw the buttons and handle clicks
-        pygame_widgets.update ( events )
-        pygame.display.update ( )
-
-def name_loop(screen):
+async def name_loop(screen):
     saved_text = ""
-    submitted = False
+    font = pygame.font.Font(None, 30)
+    small_font = pygame.font.Font(None, 22)
+    input_rect = pygame.Rect(40, 150, 320, 50)
 
-    def save_input() :
-        nonlocal saved_text,submitted
-        saved_text = name_input.getText ( )
-        name_input.hide()
-        submitted = True
-        print ( f"Stored in variable: {saved_text}" )
-
-    name_input = TextBox (
-        screen , 5 , 6 , 300 , 50 ,
-        fontSize=30 ,
-        placeholderText='Enter your name here...' ,
-        onSubmit=save_input
-    )
-    while not submitted :
+    while True:
         events = pygame.event.get ( )
         for event in events :
             if event.type == pygame.QUIT :
-                quit_game ( )
+                return saved_text or "Player"
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_RETURN:
+                    return saved_text.strip() or "Player"
+                if event.key == pygame.K_BACKSPACE:
+                    saved_text = saved_text[:-1]
+                elif event.unicode and event.unicode.isprintable():
+                    if len(saved_text) < 24:
+                        saved_text += event.unicode
 
         screen.fill ( (0 , 0 , 0) )
-
-        # 3. Let pygame_widgets draw the buttons and handle clicks
-        pygame_widgets.update ( events )
-        pygame.display.update ( )
-    return saved_text
+        screen.blit(font.render("Enter your name", True, (255, 255, 255)),
+                    (40, 90))
+        pygame.draw.rect(screen, (255, 255, 255), input_rect, 2)
+        screen.blit(font.render(saved_text or "Your name...", True,
+                                (220, 220, 220) if saved_text else (120, 120, 120)),
+                    (50, 163))
+        screen.blit(small_font.render("Press Enter to continue", True, (200, 200, 200)),
+                    (40, 220))
+        pygame.display.flip ( )
+        await asyncio.sleep(0)

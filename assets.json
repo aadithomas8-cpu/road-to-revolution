@@ -1,7 +1,10 @@
 {
+  "window_settings" : {
+    "window_size" : [400,400],
+    "tile_count" : [5,5]
+  },
  "text_assets": {
-  "sceneId": "john_locke_intro",
-  "lines": [
+  "john_locke_intro": [
     {
       "speaker": "John Locke",
       "text": "Hey there! What's your name?"
@@ -42,28 +45,134 @@
       "speaker": "John Locke",
       "text": "Good luck!"
     }
+  ],
+  "washington_dialogue" : [
+    {
+      "speaker" : "{player_name}",
+      "text" : "Who are you?"
+    },
+    {
+      "speaker" : "George Washington",
+      "text" : "I think it tells you above..."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "Why do you look like you're fighting a war?"
+    },
+    {
+      "speaker" :"George Washington",
+      "text" : "Britain and France are at war. I'm the colonel of the Virginia Regiment."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "What do you want to get out of the war?"
+    },
+    {
+      "speaker" : "George Washington",
+      "text" : "The 13 Colonies are short on land. If we win the war, we'll get fresh, arable land!"
+    }
   ]
 }
 ,"img_assets": {
-    "dirt_image" :
-        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png" ,
-         0 , 0 , 192 , 194],
-
-    "water_image" :
-    ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Terrain/Tileset/Water Background color.png",
-     0,0,40,40],
-
-    "player_image" :
-        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Idle.png" ,
-         0 , 0 , 87 , 87] ,
-
-    "locke_image" :
-        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Units/Purple Units/Monk/Idle.png" ,
-         0 , 0 , 80 , 80] ,
-
-    "washington_image" :
-        ["/Users/aadithomas/Documents/Python Projects/Road To Revolution/Tiny Swords (Free Pack)/Units/Blue Units/Warrior/Warrior_Idle.png" ,
-         0 , 0 , 80 , 66]
-   
+    "dirt_image": [
+      "Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png",
+      0, 0, 189, 189
+    ],
+    "water_image": [
+      "Tiny Swords (Free Pack)/Terrain/Tileset/Water Background color.png",
+      0, 0, 64, 64
+    ],
+    "player_image": [
+      "Tiny Swords (Free Pack)/Units/Black Units/Pawn/Pawn_Idle.png",
+      0, 0, 87, 87
+    ],
+    "locke_image": [
+      "Tiny Swords (Free Pack)/Units/Purple Units/Monk/Idle.png",
+      0, 0, 80, 80
+    ],
+    "washington_image": [
+      "Tiny Swords (Free Pack)/Units/Blue Units/Warrior/Warrior_Idle.png",
+      0, 0, 80, 80
+    ],
+    "will_franklin_image": [
+      "Tiny Swords (Free Pack)/Units/Red Units/Archer/Archer_Idle.png",
+      0, 0, 80, 80
+    ],
+    "plant_image": [
+      "Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe1.png",
+      0, 0, 90, 90
+    ],
+    "lava_image": [
+      "Tiny Swords (Free Pack)/Terrain/Tileset/lava_tile.png",
+      0, 0, 554, 554
+    ],
+    "scrap_image": [
+      "Tiny Swords (Free Pack)/Terrain/Decorations/independence_scrap.png",
+      0, 0, 295, 295
+    ],
+    "church_image": [
+      "Tiny Swords (Free Pack)/Buildings/Yellow Buildings/Monastery.png",
+      0, 0, 320, 320
+    ]
+      },
+  "levels": {
+  "ids": {
+    "ground": 0,
+    "water": 1,
+    "lava": 2,
+    "locke": 3,
+    "washington": 4,
+    "building": 5,
+    "plant": 6,
+    "declaration_scrap": 7
+  },
+  "level_1": {
+    "tile_map": [
+      [0, 0, 0, 1, 1],
+      [0, 0, 0, 0, 1],
+      [2, 0, 0, 0, 0],
+      [2, 0, 1, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "object_map": [
+      [6, null, null, null, 6],
+      [null, 5, null, null, null],
+      [null, null, null, 3, null],
+      [null, 6, null, null, 5],
+      [null, null, null, null, 7]
+    ]
+  },
+  "level_2": {
+    "tile_map": [
+      [0, 1, 1, 0, 0],
+      [0, 0, 1, 0, 2],
+      [0, 0, 0, 0, 2],
+      [1, 0, 0, 0, 0],
+      [1, 0, 0, 0, 0]
+    ],
+    "object_map": [
+      [null, null, null, 6, null],
+      [null, 5, null, null, null],
+      [null, null, null, null, null],
+      [null, null, 6, null, null],
+      [7, null, null, null, 4]
+    ]
+  },
+  "level_3": {
+    "tile_map": [
+      [0, 0, 1, 1, 0],
+      [0, 0, 0, 1, 0],
+      [2, 0, 0, 0, 0],
+      [2, 0, 1, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "object_map": [
+      [6, null, null, null, null],
+      [null, null, null, null, null],
+      [null, null, null, null, null],
+      [null, null, null, null, null],
+      [null, null, null, null, 7]
+    ]
+}
 }
 }

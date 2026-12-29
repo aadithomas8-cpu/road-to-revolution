@@ -1,31 +1,52 @@
-import textwrap
 
 import pygame
 
 # Tile Class
 class tile :
-    def __init__(self , x_pos , y_pos , bg_image, comp_assets) :
+    def __init__(self, x_pos, y_pos,window_x , window_y , tile_x , tile_y ,  bg_image, comp_assets, level_ids) :
         self.x_pos = int ( x_pos )
         self.y_pos = int ( y_pos )
-        self.tile_width = 40
-        self.tile_height = 40
-        self.bg_image = int ( bg_image )
+        self.tile_width = window_x // tile_x
+        self.tile_height = window_y // tile_y
+        tile_id = int(bg_image)
         self.rect = pygame.Rect ( self.x_pos , self.y_pos , self.tile_width , self.tile_height )
-        if self.bg_image == 0 :
-            self.bg_image = comp_assets[0]["dirt_image"]
-        elif self.bg_image == 1 :
-            self.bg_image = comp_assets[0]["water_image"]
+        image_keys = {
+            level_ids["ground"]: "dirt_image",
+            level_ids["water"]: "water_image",
+            level_ids["lava"]: "lava_image",
+        }
+        if tile_id not in image_keys:
+            raise ValueError(f"Tile ID {tile_id} has no image mapping")
+        self.bg_image = comp_assets[image_keys[tile_id]]
+
+def map_object_image(object_id, comp_assets, level_ids):
+    image_keys = {
+        level_ids["locke"]: "locke_image",
+        level_ids["washington"]: "washington_image",
+        level_ids["building"]: "church_image",
+        level_ids["plant"]: "plant_image",
+        level_ids["declaration_scrap"]: "scrap_image",
+    }
+    if object_id not in image_keys:
+        raise ValueError(f"Object ID {object_id} has no image mapping")
+    return comp_assets[image_keys[object_id]]
 
 class decorations :
-    def __init__(self, x_pos, y_pos, decor_image, comp_assets):
+    def __init__(self, x_pos, y_pos, decor_image, comp_assets, level_ids):
         self.x_pos = x_pos
         self.y_pos = y_pos
         self.tile_width = 40
         self.tile_height = 40
-        self.decor_image = int(decor_image)
+        decor_id = int(decor_image)
         self.rect = pygame.Rect(self.x_pos, self.y_pos, self.tile_width, self.tile_height)
-        if self.decor_image == 0:
-            self.decor_image = comp_assets[0]["big_bush"]
+        decoration_ids = {
+            level_ids["building"],
+            level_ids["plant"],
+            level_ids["declaration_scrap"],
+        }
+        if decor_id not in decoration_ids:
+            raise ValueError(f"Decoration ID {decor_id} has no image mapping")
+        self.decor_image = map_object_image(decor_id, comp_assets, level_ids)
 # Character Class
 class character :
     def __init__(self , x , y) :
@@ -41,24 +62,19 @@ class player(character):
         self.player_name = player_name
         self.character_img = comp_assets["player_image"]
 class npc(character):
-    def __init__(self, x, y, character_img, img_assets, dialogue_assets, player_name=""):
+    def __init__(self, x, y, character_img, dialogue_assets, player_name=""):
         super().__init__(x, y)
-        self.character_img = int ( character_img )
+        self.character_img = character_img
         self.dialogue = dialogue_assets
         self.convo_index = 0
-        # John Locke
-        if self.character_img == 1 :
-            self.character_img = img_assets["locke_image"]
-        # George Washington
-        elif self.character_img == 2 :
-            self.character_img = img_assets["washington_image"]
+        self.player_name = player_name
 
 # Text Class
 def text(screen, npc, title_font, body_font, player_name):
     banner_rect = pygame.Rect ( 10 , 300 , 420 , 90 )
     # Inside of Banner BG
-    convo_title_text = npc.dialogue[npc.convo_index][0]
-    convo_body_text = npc.dialogue[npc.convo_index][1]
+    convo_title_text = npc.dialogue[npc.convo_index]["speaker"]
+    convo_body_text = npc.dialogue[npc.convo_index]["text"]
 
     convo_title_text = convo_title_text.replace("{player_name}", player_name)
     convo_body_text = convo_body_text.replace("{player_name}", player_name)
