@@ -1,0 +1,3818 @@
+{
+  "source_folder": "Tiny Swords (Free Pack)",
+  "preview_folder": "Tiny Swords (Free Pack) - Square Preview",
+  "rules": [
+    "Keep one first frame from each horizontally tiled idle image.",
+    "Keep static non-unit assets as complete images.",
+    "Center-pad all retained content with transparency to a square canvas.",
+    "Omit non-idle unit assets, Particle FX, and Sheep_Move.",
+    "Original source files are unchanged."
+  ],
+  "source_image_count": 412,
+  "preview_image_count": 238,
+  "skipped_image_count": 174,
+  "operations": {
+    "padded": 181,
+    "first_idle_frame": 57
+  },
+  "contact_sheets": [
+    "contact_sheets/buildings.jpg",
+    "contact_sheets/terrain.jpg",
+    "contact_sheets/ui_elements.jpg",
+    "contact_sheets/units.jpg"
+  ],
+  "outputs": [
+    {
+      "source": "Buildings/Black Buildings/Archery.png",
+      "output": "Buildings/Black Buildings/Archery.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Black Buildings/Barracks.png",
+      "output": "Buildings/Black Buildings/Barracks.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Black Buildings/Castle.png",
+      "output": "Buildings/Black Buildings/Castle.png",
+      "source_size": [
+        320,
+        256
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Black Buildings/House1.png",
+      "output": "Buildings/Black Buildings/House1.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Black Buildings/House2.png",
+      "output": "Buildings/Black Buildings/House2.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Black Buildings/House3.png",
+      "output": "Buildings/Black Buildings/House3.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Black Buildings/Monastery.png",
+      "output": "Buildings/Black Buildings/Monastery.png",
+      "source_size": [
+        192,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Black Buildings/Tower.png",
+      "output": "Buildings/Black Buildings/Tower.png",
+      "source_size": [
+        128,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/Archery.png",
+      "output": "Buildings/Blue Buildings/Archery.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/Barracks.png",
+      "output": "Buildings/Blue Buildings/Barracks.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/Castle.png",
+      "output": "Buildings/Blue Buildings/Castle.png",
+      "source_size": [
+        320,
+        256
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/House1.png",
+      "output": "Buildings/Blue Buildings/House1.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/House2.png",
+      "output": "Buildings/Blue Buildings/House2.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/House3.png",
+      "output": "Buildings/Blue Buildings/House3.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/Monastery.png",
+      "output": "Buildings/Blue Buildings/Monastery.png",
+      "source_size": [
+        192,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Blue Buildings/Tower.png",
+      "output": "Buildings/Blue Buildings/Tower.png",
+      "source_size": [
+        128,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/Archery.png",
+      "output": "Buildings/Purple Buildings/Archery.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/Barracks.png",
+      "output": "Buildings/Purple Buildings/Barracks.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/Castle.png",
+      "output": "Buildings/Purple Buildings/Castle.png",
+      "source_size": [
+        320,
+        256
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/House1.png",
+      "output": "Buildings/Purple Buildings/House1.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/House2.png",
+      "output": "Buildings/Purple Buildings/House2.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/House3.png",
+      "output": "Buildings/Purple Buildings/House3.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/Monastery.png",
+      "output": "Buildings/Purple Buildings/Monastery.png",
+      "source_size": [
+        192,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Purple Buildings/Tower.png",
+      "output": "Buildings/Purple Buildings/Tower.png",
+      "source_size": [
+        128,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/Archery.png",
+      "output": "Buildings/Red Buildings/Archery.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/Barracks.png",
+      "output": "Buildings/Red Buildings/Barracks.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/Castle.png",
+      "output": "Buildings/Red Buildings/Castle.png",
+      "source_size": [
+        320,
+        256
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/House1.png",
+      "output": "Buildings/Red Buildings/House1.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/House2.png",
+      "output": "Buildings/Red Buildings/House2.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/House3.png",
+      "output": "Buildings/Red Buildings/House3.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/Monastery.png",
+      "output": "Buildings/Red Buildings/Monastery.png",
+      "source_size": [
+        192,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Red Buildings/Tower.png",
+      "output": "Buildings/Red Buildings/Tower.png",
+      "source_size": [
+        128,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/Archery.png",
+      "output": "Buildings/Yellow Buildings/Archery.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/Barracks.png",
+      "output": "Buildings/Yellow Buildings/Barracks.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/Castle.png",
+      "output": "Buildings/Yellow Buildings/Castle.png",
+      "source_size": [
+        320,
+        256
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/House1.png",
+      "output": "Buildings/Yellow Buildings/House1.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/House2.png",
+      "output": "Buildings/Yellow Buildings/House2.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/House3.png",
+      "output": "Buildings/Yellow Buildings/House3.png",
+      "source_size": [
+        128,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/Monastery.png",
+      "output": "Buildings/Yellow Buildings/Monastery.png",
+      "source_size": [
+        192,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Buildings/Yellow Buildings/Tower.png",
+      "output": "Buildings/Yellow Buildings/Tower.png",
+      "source_size": [
+        128,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Bushes/Bushe1.png",
+      "output": "Terrain/Decorations/Bushes/Bushe1.png",
+      "source_size": [
+        89,
+        90
+      ],
+      "output_size": [
+        90,
+        90
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Bushes/Bushe2.png",
+      "output": "Terrain/Decorations/Bushes/Bushe2.png",
+      "source_size": [
+        1024,
+        128
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Bushes/Bushe3.png",
+      "output": "Terrain/Decorations/Bushes/Bushe3.png",
+      "source_size": [
+        1024,
+        128
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Bushes/Bushe4.png",
+      "output": "Terrain/Decorations/Bushes/Bushe4.png",
+      "source_size": [
+        1024,
+        128
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_01.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_01.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_02.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_02.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_03.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_03.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_04.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_04.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_05.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_05.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_06.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_06.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_07.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_07.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Clouds/Clouds_08.png",
+      "output": "Terrain/Decorations/Clouds/Clouds_08.png",
+      "source_size": [
+        576,
+        256
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks/Rock1.png",
+      "output": "Terrain/Decorations/Rocks/Rock1.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks/Rock2.png",
+      "output": "Terrain/Decorations/Rocks/Rock2.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks/Rock3.png",
+      "output": "Terrain/Decorations/Rocks/Rock3.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks/Rock4.png",
+      "output": "Terrain/Decorations/Rocks/Rock4.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks in the Water/Water Rocks_01.png",
+      "output": "Terrain/Decorations/Rocks in the Water/Water Rocks_01.png",
+      "source_size": [
+        1024,
+        64
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks in the Water/Water Rocks_02.png",
+      "output": "Terrain/Decorations/Rocks in the Water/Water Rocks_02.png",
+      "source_size": [
+        1024,
+        64
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks in the Water/Water Rocks_03.png",
+      "output": "Terrain/Decorations/Rocks in the Water/Water Rocks_03.png",
+      "source_size": [
+        1024,
+        64
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rocks in the Water/Water Rocks_04.png",
+      "output": "Terrain/Decorations/Rocks in the Water/Water Rocks_04.png",
+      "source_size": [
+        1024,
+        64
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/Rubber Duck/Rubber duck.png",
+      "output": "Terrain/Decorations/Rubber Duck/Rubber duck.png",
+      "source_size": [
+        96,
+        32
+      ],
+      "output_size": [
+        96,
+        96
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Decorations/independence_scrap.png",
+      "output": "Terrain/Decorations/independence_scrap.png",
+      "source_size": [
+        295,
+        295
+      ],
+      "output_size": [
+        295,
+        295
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Resource/Gold_Resource.png",
+      "output": "Terrain/Resources/Gold/Gold Resource/Gold_Resource.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Resource/Gold_Resource_Highlight.png",
+      "output": "Terrain/Resources/Gold/Gold Resource/Gold_Resource_Highlight.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 1.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 1.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 1_Highlight.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 1_Highlight.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 2.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 2.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 2_Highlight.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 2_Highlight.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 3.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 3.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 3_Highlight.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 3_Highlight.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 4.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 4.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 4_Highlight.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 4_Highlight.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 5.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 5.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 5_Highlight.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 5_Highlight.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 6.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 6.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Gold/Gold Stones/Gold Stone 6_Highlight.png",
+      "output": "Terrain/Resources/Gold/Gold Stones/Gold Stone 6_Highlight.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Meat/Meat Resource/Meat Resource.png",
+      "output": "Terrain/Resources/Meat/Meat Resource/Meat Resource.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Meat/Sheep/Sheep_Grass.png",
+      "output": "Terrain/Resources/Meat/Sheep/Sheep_Grass.png",
+      "source_size": [
+        1536,
+        128
+      ],
+      "output_size": [
+        1536,
+        1536
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Meat/Sheep/Sheep_Idle.png",
+      "output": "Terrain/Resources/Meat/Sheep/Sheep_Idle.png",
+      "source_size": [
+        768,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Terrain/Resources/Tools/Tool_01.png",
+      "output": "Terrain/Resources/Tools/Tool_01.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Tools/Tool_02.png",
+      "output": "Terrain/Resources/Tools/Tool_02.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Tools/Tool_03.png",
+      "output": "Terrain/Resources/Tools/Tool_03.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Tools/Tool_04.png",
+      "output": "Terrain/Resources/Tools/Tool_04.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Stump 1.png",
+      "output": "Terrain/Resources/Wood/Trees/Stump 1.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Stump 2.png",
+      "output": "Terrain/Resources/Wood/Trees/Stump 2.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Stump 3.png",
+      "output": "Terrain/Resources/Wood/Trees/Stump 3.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Stump 4.png",
+      "output": "Terrain/Resources/Wood/Trees/Stump 4.png",
+      "source_size": [
+        192,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Tree1.png",
+      "output": "Terrain/Resources/Wood/Trees/Tree1.png",
+      "source_size": [
+        1536,
+        256
+      ],
+      "output_size": [
+        1536,
+        1536
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Tree2.png",
+      "output": "Terrain/Resources/Wood/Trees/Tree2.png",
+      "source_size": [
+        1536,
+        256
+      ],
+      "output_size": [
+        1536,
+        1536
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Tree3.png",
+      "output": "Terrain/Resources/Wood/Trees/Tree3.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        1536,
+        1536
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Trees/Tree4.png",
+      "output": "Terrain/Resources/Wood/Trees/Tree4.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        1536,
+        1536
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Resources/Wood/Wood Resource/Wood Resource.png",
+      "output": "Terrain/Resources/Wood/Wood Resource/Wood Resource.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Shadow.png",
+      "output": "Terrain/Tileset/Shadow.png",
+      "source_size": [
+        192,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Tilemap_color1.png",
+      "output": "Terrain/Tileset/Tilemap_color1.png",
+      "source_size": [
+        189,
+        189
+      ],
+      "output_size": [
+        189,
+        189
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Tilemap_color2.png",
+      "output": "Terrain/Tileset/Tilemap_color2.png",
+      "source_size": [
+        576,
+        384
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Tilemap_color3.png",
+      "output": "Terrain/Tileset/Tilemap_color3.png",
+      "source_size": [
+        576,
+        384
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Tilemap_color4.png",
+      "output": "Terrain/Tileset/Tilemap_color4.png",
+      "source_size": [
+        576,
+        384
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Tilemap_color5.png",
+      "output": "Terrain/Tileset/Tilemap_color5.png",
+      "source_size": [
+        576,
+        384
+      ],
+      "output_size": [
+        576,
+        576
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Water Background color.png",
+      "output": "Terrain/Tileset/Water Background color.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/Water Foam.png",
+      "output": "Terrain/Tileset/Water Foam.png",
+      "source_size": [
+        3072,
+        192
+      ],
+      "output_size": [
+        3072,
+        3072
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Terrain/Tileset/lava_tile.png",
+      "output": "Terrain/Tileset/lava_tile.png",
+      "source_size": [
+        554,
+        554
+      ],
+      "output_size": [
+        554,
+        554
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Banners from the store page/Banner/Banner.png",
+      "output": "UI Elements/UI Banners from the store page/Banner/Banner.png",
+      "source_size": [
+        704,
+        512
+      ],
+      "output_size": [
+        704,
+        704
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Banners from the store page/Banner/Slots.png",
+      "output": "UI Elements/UI Banners from the store page/Banner/Slots.png",
+      "source_size": [
+        320,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Black.png",
+      "output": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Black.png",
+      "source_size": [
+        960,
+        576
+      ],
+      "output_size": [
+        960,
+        960
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Blue.png",
+      "output": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Blue.png",
+      "source_size": [
+        960,
+        576
+      ],
+      "output_size": [
+        960,
+        960
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Purple.png",
+      "output": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Purple.png",
+      "source_size": [
+        960,
+        576
+      ],
+      "output_size": [
+        960,
+        960
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Red.png",
+      "output": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Red.png",
+      "source_size": [
+        960,
+        576
+      ],
+      "output_size": [
+        960,
+        960
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Yellow.png",
+      "output": "UI Elements/UI Banners from the store page/Ribbons/Ribbon_Yellow.png",
+      "source_size": [
+        960,
+        576
+      ],
+      "output_size": [
+        960,
+        960
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Banners/Banner.png",
+      "output": "UI Elements/UI Elements/Banners/Banner.png",
+      "source_size": [
+        448,
+        448
+      ],
+      "output_size": [
+        448,
+        448
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Banners/Banner_Slots.png",
+      "output": "UI Elements/UI Elements/Banners/Banner_Slots.png",
+      "source_size": [
+        192,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Bars/BigBar_Base.png",
+      "output": "UI Elements/UI Elements/Bars/BigBar_Base.png",
+      "source_size": [
+        320,
+        64
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Bars/BigBar_Fill.png",
+      "output": "UI Elements/UI Elements/Bars/BigBar_Fill.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Bars/SmallBar_Base.png",
+      "output": "UI Elements/UI Elements/Bars/SmallBar_Base.png",
+      "source_size": [
+        320,
+        64
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Bars/SmallBar_Fill.png",
+      "output": "UI Elements/UI Elements/Bars/SmallBar_Fill.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/BigBlueButton_Pressed.png",
+      "output": "UI Elements/UI Elements/Buttons/BigBlueButton_Pressed.png",
+      "source_size": [
+        320,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/BigBlueButton_Regular.png",
+      "output": "UI Elements/UI Elements/Buttons/BigBlueButton_Regular.png",
+      "source_size": [
+        320,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/BigRedButton_Pressed.png",
+      "output": "UI Elements/UI Elements/Buttons/BigRedButton_Pressed.png",
+      "source_size": [
+        320,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/BigRedButton_Regular.png",
+      "output": "UI Elements/UI Elements/Buttons/BigRedButton_Regular.png",
+      "source_size": [
+        320,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallBlueRoundButton_Pressed.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallBlueRoundButton_Pressed.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallBlueRoundButton_Regular.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallBlueRoundButton_Regular.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Pressed.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Pressed.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Regular.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallBlueSquareButton_Regular.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallRedRoundButton_Pressed.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallRedRoundButton_Pressed.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallRedRoundButton_Regular.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallRedRoundButton_Regular.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallRedSquareButton_Pressed.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallRedSquareButton_Pressed.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/SmallRedSquareButton_Regular.png",
+      "output": "UI Elements/UI Elements/Buttons/SmallRedSquareButton_Regular.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/TinyRoundBlueButton.png",
+      "output": "UI Elements/UI Elements/Buttons/TinyRoundBlueButton.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/TinyRoundRedButton.png",
+      "output": "UI Elements/UI Elements/Buttons/TinyRoundRedButton.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/TinySquareBlueButton.png",
+      "output": "UI Elements/UI Elements/Buttons/TinySquareBlueButton.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Buttons/TinySquareRedButton.png",
+      "output": "UI Elements/UI Elements/Buttons/TinySquareRedButton.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Cursors/Cursor_01.png",
+      "output": "UI Elements/UI Elements/Cursors/Cursor_01.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Cursors/Cursor_02.png",
+      "output": "UI Elements/UI Elements/Cursors/Cursor_02.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Cursors/Cursor_03.png",
+      "output": "UI Elements/UI Elements/Cursors/Cursor_03.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Cursors/Cursor_04.png",
+      "output": "UI Elements/UI Elements/Cursors/Cursor_04.png",
+      "source_size": [
+        128,
+        128
+      ],
+      "output_size": [
+        128,
+        128
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_01.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_01.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_02.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_02.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_03.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_03.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_04.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_04.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_05.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_05.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_06.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_06.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_07.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_07.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_08.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_08.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_09.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_09.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_10.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_10.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_11.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_11.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_12.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_12.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_13.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_13.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_14.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_14.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_15.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_15.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_16.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_16.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_17.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_17.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_18.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_18.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_19.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_19.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_20.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_20.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_21.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_21.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_22.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_22.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_23.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_23.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_24.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_24.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Human Avatars/Avatars_25.png",
+      "output": "UI Elements/UI Elements/Human Avatars/Avatars_25.png",
+      "source_size": [
+        256,
+        256
+      ],
+      "output_size": [
+        256,
+        256
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_01.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_01.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_02.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_02.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_03.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_03.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_04.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_04.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_05.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_05.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_06.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_06.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_07.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_07.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_08.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_08.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_09.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_09.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_10.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_10.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_11.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_11.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Icons/Icon_12.png",
+      "output": "UI Elements/UI Elements/Icons/Icon_12.png",
+      "source_size": [
+        64,
+        64
+      ],
+      "output_size": [
+        64,
+        64
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Papers/RegularPaper.png",
+      "output": "UI Elements/UI Elements/Papers/RegularPaper.png",
+      "source_size": [
+        320,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Papers/SpecialPaper.png",
+      "output": "UI Elements/UI Elements/Papers/SpecialPaper.png",
+      "source_size": [
+        320,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Ribbons/BigRibbons.png",
+      "output": "UI Elements/UI Elements/Ribbons/BigRibbons.png",
+      "source_size": [
+        448,
+        640
+      ],
+      "output_size": [
+        640,
+        640
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Ribbons/SmallRibbons.png",
+      "output": "UI Elements/UI Elements/Ribbons/SmallRibbons.png",
+      "source_size": [
+        320,
+        640
+      ],
+      "output_size": [
+        640,
+        640
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Swords/Swords.png",
+      "output": "UI Elements/UI Elements/Swords/Swords.png",
+      "source_size": [
+        448,
+        640
+      ],
+      "output_size": [
+        640,
+        640
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Wood Table/WoodTable.png",
+      "output": "UI Elements/UI Elements/Wood Table/WoodTable.png",
+      "source_size": [
+        448,
+        448
+      ],
+      "output_size": [
+        448,
+        448
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "UI Elements/UI Elements/Wood Table/WoodTable_Slots.png",
+      "output": "UI Elements/UI Elements/Wood Table/WoodTable_Slots.png",
+      "source_size": [
+        192,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Units/Black Units/Archer/Archer_Idle.png",
+      "output": "Units/Black Units/Archer/Archer_Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Idle.png",
+      "output": "Units/Black Units/Lancer/Lancer_Idle.png",
+      "source_size": [
+        3840,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Monk/Idle.png",
+      "output": "Units/Black Units/Monk/Idle.png",
+      "source_size": [
+        80,
+        80
+      ],
+      "output_size": [
+        80,
+        80
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle Axe.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle Axe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle Gold.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle Gold.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle Hammer.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle Hammer.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle Knife.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle Knife.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle Meat.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle Meat.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle Pickaxe.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle Pickaxe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle Wood.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle Wood.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Idle.png",
+      "output": "Units/Black Units/Pawn/Pawn_Idle.png",
+      "source_size": [
+        87,
+        87
+      ],
+      "output_size": [
+        87,
+        87
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Units/Black Units/Warrior/Warrior_Idle.png",
+      "output": "Units/Black Units/Warrior/Warrior_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Archer/Archer_Idle.png",
+      "output": "Units/Blue Units/Archer/Archer_Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Idle.png",
+      "output": "Units/Blue Units/Lancer/Lancer_Idle.png",
+      "source_size": [
+        3840,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Monk/Idle.png",
+      "output": "Units/Blue Units/Monk/Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle Axe.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle Axe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle Gold.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle Gold.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle Hammer.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle Hammer.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle Knife.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle Knife.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle Meat.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle Meat.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle Pickaxe.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle Pickaxe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle Wood.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle Wood.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Idle.png",
+      "output": "Units/Blue Units/Pawn/Pawn_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Blue Units/Warrior/Warrior_Idle.png",
+      "output": "Units/Blue Units/Warrior/Warrior_Idle.png",
+      "source_size": [
+        80,
+        66
+      ],
+      "output_size": [
+        80,
+        80
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Units/Purple Units/Archer/Archer_Idle.png",
+      "output": "Units/Purple Units/Archer/Archer_Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Idle.png",
+      "output": "Units/Purple Units/Lancer/Lancer_Idle.png",
+      "source_size": [
+        3840,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Monk/Idle.png",
+      "output": "Units/Purple Units/Monk/Idle.png",
+      "source_size": [
+        80,
+        80
+      ],
+      "output_size": [
+        80,
+        80
+      ],
+      "operation": "padded"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle Axe.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle Axe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle Gold.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle Gold.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle Hammer.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle Hammer.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle Knife.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle Knife.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle Meat.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle Meat.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle Pickaxe.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle Pickaxe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle Wood.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle Wood.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Idle.png",
+      "output": "Units/Purple Units/Pawn/Pawn_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Purple Units/Warrior/Warrior_Idle.png",
+      "output": "Units/Purple Units/Warrior/Warrior_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Archer/Archer_Idle.png",
+      "output": "Units/Red Units/Archer/Archer_Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Idle.png",
+      "output": "Units/Red Units/Lancer/Lancer_Idle.png",
+      "source_size": [
+        3840,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Monk/Idle.png",
+      "output": "Units/Red Units/Monk/Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle Axe.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle Axe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle Gold.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle Gold.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle Hammer.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle Hammer.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle Knife.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle Knife.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle Meat.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle Meat.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle Pickaxe.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle Pickaxe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle Wood.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle Wood.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Idle.png",
+      "output": "Units/Red Units/Pawn/Pawn_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Red Units/Warrior/Warrior_Idle.png",
+      "output": "Units/Red Units/Warrior/Warrior_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Archer/Archer_Idle.png",
+      "output": "Units/Yellow Units/Archer/Archer_Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Idle.png",
+      "output": "Units/Yellow Units/Lancer/Lancer_Idle.png",
+      "source_size": [
+        3840,
+        320
+      ],
+      "output_size": [
+        320,
+        320
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Monk/Idle.png",
+      "output": "Units/Yellow Units/Monk/Idle.png",
+      "source_size": [
+        1152,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle Axe.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle Axe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle Gold.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle Gold.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle Hammer.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle Hammer.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle Knife.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle Knife.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle Meat.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle Meat.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle Pickaxe.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle Pickaxe.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle Wood.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle Wood.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Idle.png",
+      "output": "Units/Yellow Units/Pawn/Pawn_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    },
+    {
+      "source": "Units/Yellow Units/Warrior/Warrior_Idle.png",
+      "output": "Units/Yellow Units/Warrior/Warrior_Idle.png",
+      "source_size": [
+        1536,
+        192
+      ],
+      "output_size": [
+        192,
+        192
+      ],
+      "operation": "first_idle_frame"
+    }
+  ],
+  "skipped": [
+    {
+      "source": "Particle FX/Dust_01.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Particle FX/Dust_02.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Particle FX/Explosion_01.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Particle FX/Explosion_02.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Particle FX/Fire_01.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Particle FX/Fire_02.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Particle FX/Fire_03.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Particle FX/Water Splash.png",
+      "reason": "particle animation"
+    },
+    {
+      "source": "Terrain/Resources/Meat/Sheep/Sheep_Move.png",
+      "reason": "non-idle sheep animation"
+    },
+    {
+      "source": "Units/Black Units/Archer/Archer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Archer/Archer_Shoot.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Archer/Arrow.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_DownRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_DownRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Down_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Down_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Right_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Right_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_UpRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_UpRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Up_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Lancer/Lancer_Up_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Monk/Heal.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Monk/Heal_Effect.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Monk/Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Interact Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Interact Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Interact Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Interact Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run Gold.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run Meat.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run Wood.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Pawn/Pawn_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Warrior/Warrior_Attack1.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Warrior/Warrior_Attack2.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Warrior/Warrior_Guard.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Black Units/Warrior/Warrior_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Archer/Archer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Archer/Archer_Shoot.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Archer/Arrow.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_DownRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_DownRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Down_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Down_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Right_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Right_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_UpRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_UpRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Up_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Lancer/Lancer_Up_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Monk/Heal.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Monk/Heal_Effect.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Monk/Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Interact Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Interact Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Interact Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Interact Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run Gold.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run Meat.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run Wood.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Pawn/Pawn_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Warrior/Warrior_Attack1.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Warrior/Warrior_Attack2.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Warrior/Warrior_Guard.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Blue Units/Warrior/Warrior_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Archer/Archer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Archer/Archer_Shoot.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Archer/Arrow.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_DownRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_DownRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Down_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Down_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Right_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Right_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_UpRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_UpRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Up_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Lancer/Lancer_Up_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Monk/Heal.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Monk/Heal_Effect.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Monk/Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Interact Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Interact Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Interact Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Interact Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run Gold.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run Meat.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run Wood.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Pawn/Pawn_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Warrior/Warrior_Attack1.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Warrior/Warrior_Attack2.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Warrior/Warrior_Guard.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Purple Units/Warrior/Warrior_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Archer/Archer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Archer/Archer_Shoot.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Archer/Arrow.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_DownRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_DownRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Down_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Down_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Right_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Right_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_UpRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_UpRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Up_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Lancer/Lancer_Up_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Monk/Heal.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Monk/Heal_Effect.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Monk/Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Interact Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Interact Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Interact Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Interact Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run Gold.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run Meat.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run Wood.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Pawn/Pawn_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Warrior/Warrior_Attack1.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Warrior/Warrior_Attack2.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Warrior/Warrior_Guard.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Red Units/Warrior/Warrior_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Archer/Archer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Archer/Archer_Shoot.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Archer/Arrow.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_DownRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_DownRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Down_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Down_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Right_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Right_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_UpRight_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_UpRight_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Up_Attack.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Lancer/Lancer_Up_Defence.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Monk/Heal.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Monk/Heal_Effect.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Monk/Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Interact Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Interact Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Interact Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Interact Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run Axe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run Gold.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run Hammer.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run Knife.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run Meat.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run Pickaxe.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run Wood.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Pawn/Pawn_Run.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Warrior/Warrior_Attack1.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Warrior/Warrior_Attack2.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Warrior/Warrior_Guard.png",
+      "reason": "non-idle unit/action asset"
+    },
+    {
+      "source": "Units/Yellow Units/Warrior/Warrior_Run.png",
+      "reason": "non-idle unit/action asset"
+    }
+  ]
+}
