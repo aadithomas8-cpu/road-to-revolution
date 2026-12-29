@@ -62,6 +62,21 @@ jobs:
               raise SystemExit(
                   f"Expected one BrowserFS script tag, found {replacements}"
               )
+          archive = Path("build/web/road-to-revolution.tar.gz")
+          versioned_archive = archive.with_name(
+              f"road-to-revolution-${{ github.sha }}.tar.gz"
+          )
+          archive.replace(versioned_archive)
+          html, archive_replacements = re.subn(
+              r'"road-to-revolution\.tar\.gz"',
+              f'"{versioned_archive.name}"',
+              html,
+          )
+          if archive_replacements != 1:
+              raise SystemExit(
+                  "Expected one Pygbag archive reference, "
+                  f"found {archive_replacements}"
+              )
           index.write_text(html)
           PY
 
