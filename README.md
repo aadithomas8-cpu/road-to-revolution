@@ -1,25 +1,27 @@
 # Road to Revolution
 
-A Pygame game packaged for the web with Pygbag.
+## Play the game
 
-## Play online
+**[▶ Play Road to Revolution in your browser](https://aadithomas8-cpu.github.io/road-to-revolution/)**
 
-**[Click here to play Road to Revolution](https://aadithomas8-cpu.github.io/road-to-revolution/)**
+No download, installation, or coding is needed. On the game page, select **Play Game**, enter a name, and press **Enter**.
 
-## Run locally
+### What you need
+
+- A modern desktop browser (Chrome, Firefox, Edge, or Safari).
+- An internet connection to load the game.
+- A keyboard: move with **WASD** or the **arrow keys**; press **Space** to continue conversations.
+- **No special firmware or software installation.**
+
+## Run or build the project
+
+To run it locally, install Python and Pygbag:
 
 ```bash
 python -m pip install pygbag pygame-ce
 python -m pygbag .
 ```
 
-Open `http://localhost:8000`.
+Then open `http://localhost:8000`.
 
-## Deploy to GitHub Pages
-
-1. Push this repository to GitHub.
-2. Open **Settings > Pages** in the GitHub repository.
-3. Set **Source** to **GitHub Actions**.
-4. Push to the `main` branch or run the **Deploy Pygbag game to GitHub Pages** workflow manually.
-
-The workflow builds the game and deploys [build/web/](/build/web/) to GitHub Pages.
+The GitHub Pages workflow builds and publishes the browser version whenever changes are pushed to `main`.
