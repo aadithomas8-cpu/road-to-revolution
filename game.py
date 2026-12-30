@@ -1,7 +1,7 @@
 import pygame
 import entities
 import asyncio
-
+import menu
 
 def create_tile_list(tile_map, window_x, window_y, img_assets, level_ids):
     if not tile_map or not tile_map[0]:
@@ -34,21 +34,29 @@ def create_level_objects(object_map, tile_w_px, tile_h_px, level_ids, img_assets
     object_ids = {
         level_ids["locke"],
         level_ids["washington"],
+        level_ids["william"],
+        level_ids["attucks"],
         level_ids["building"],
         level_ids["plant"],
         level_ids["declaration_scrap"],
+        level_ids["banner"],
+        level_ids["archery_hut"]
     }
     solid_ids = {
         level_ids["locke"],
         level_ids["washington"],
+        level_ids["william"],
+        level_ids["attucks"],
         level_ids["building"],
+        level_ids["banner"],
+        level_ids["archery_hut"],
     }
-    locke_id = level_ids["locke"]
-    washington_id = level_ids["washington"]
     map_objects = []
     solid_positions = []
     locke_npc = None
     washington_npc = None
+    william_npc = None
+    attucks_npc = None
     for row, object_row in enumerate(object_map):
         for col, object_id in enumerate(object_row):
             if object_id is None:
@@ -59,42 +67,83 @@ def create_level_objects(object_map, tile_w_px, tile_h_px, level_ids, img_assets
             x = col * tile_w_px
             y = row * tile_h_px
             image = entities.map_object_image(object_id, img_assets, level_ids)
-            map_objects.append((object_id, x, y, image))
-            if object_id in solid_ids:
-                solid_positions.append((x, y))
-            if object_id == locke_id:
-                if locke_npc is not None:
-                    raise ValueError("A level can contain only one Locke NPC")
-                locke_npc = entities.npc(
-                    x,
-                    y,
-                    image,
-                    text_assets["John Locke"],
-                    player_name,
-                )
-            if object_id == washington_id:
-                if washington_npc is not None:
-                    raise ValueError("A level can contain only one Washington NPC")
-                washington_npc = entities.npc(
-                    x,
-                    y,
-                    image,
-                    text_assets["George Washington"],
-                    player_name,
-                )
+
+            if object_id not in {level_ids["william"], level_ids["attucks"]}:
+                map_objects.append((image, pygame.Rect(x,y,tile_w_px, tile_h_px)))
+            if object_id in solid_ids: 
+                if object_id != level_ids["banner"]:
+                    solid_positions.append(pygame.Rect(x,y,tile_w_px,tile_h_px))     
+                if object_id == level_ids["locke"]:
+                    if locke_npc is not None:
+                        raise ValueError("A level can contain only one Locke NPC")
+                    locke_npc = entities.npc(
+                        x,
+                        y,
+                        3,
+                        text_assets["John Locke"],
+                        level_ids,
+                        player_name,
+                        img_assets,
+                    )
+                if object_id == level_ids["washington"]:
+                    if washington_npc is not None:
+                        raise ValueError("A level can contain only one Washington NPC")
+                    washington_npc = entities.npc(
+                        x,
+                        y,
+                        4,
+                        text_assets["George Washington"],
+                        level_ids,
+                        player_name,
+                        img_assets,
+                    )
+                if object_id == level_ids["william"]:
+                    if william_npc is not None:
+                        raise ValueError("A level can contain only one William NPC")
+                    william_npc = entities.npc(
+                        x,
+                        y,
+                        level_ids["william"],
+                        text_assets["William Franklin"],
+                        level_ids,
+                        player_name,
+                        img_assets,
+                    )
+                if object_id == level_ids["attucks"]:
+                    if attucks_npc is not None:
+                        raise ValueError("A level can contain only one Attucks NPC")
+                    attucks_npc = entities.npc(
+                        x,
+                        y,
+                        level_ids["attucks"],
+                        text_assets["Crispus Attucks"],
+                        level_ids,
+                        player_name,
+                        img_assets,
+                    )
+                if object_id == level_ids["banner"]:
+                    solid_positions.append(pygame.Rect(x,y,tile_w_px*2,tile_h_px))
 
 
-    return map_objects, solid_positions, locke_npc, washington_npc
-
-
-async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_width, tile_height) :
+    return map_objects, solid_positions, locke_npc, washington_npc, william_npc, attucks_npc
+async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
     img_assets = comp_assets["img_assets"]
     text_assets = comp_assets["text_assets"]
 
+    def banner_display(tile_w_px, tile_h_px, font, collected_val):
+        banner_img_file = img_assets["banner_image"]
+        banner_formatted = pygame.transform.scale(banner_img_file,(tile_w_px*2, tile_h_px))
+        scroll_img_file = img_assets["scroll_image"]
+        scroll_formatted = pygame.transform.scale(scroll_img_file, (tile_w_px - 50, tile_h_px - 50))
+        value = font.render(f"{collected_val}/7", True, (0, 0, 0))
+        screen.blit(banner_formatted, (tile_w_px*3, 0))
+        screen.blit(scroll_formatted, (tile_w_px*3 + 20, 10))
+        screen.blit(value, (tile_w_px *4, 10))
     # Clock Setup
     clock = pygame.time.Clock ( )
     title_font = pygame.font.Font ( None , 20 )
     body_font = pygame.font.Font ( None , 17 )
+    banner_font = pygame.font.Font ( None , 40 )
     level_maps = comp_assets["levels"]
     level_ids = level_maps["ids"]
     level_names = [name for name in level_maps if name != "ids"]
@@ -108,8 +157,8 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
     tile_list = create_tile_list(tile_map, window_x, window_y, img_assets, level_ids)
     tile_w_px = window_x // len(tile_map[0])
     tile_h_px = window_y // len(tile_map)
-    player_movement_speed = tile_w_px
-    map_objects, object_list, locke_npc, washington_npc = create_level_objects(
+    player_movement_speed = max(1, tile_w_px // 4)
+    map_objects, object_list, locke_npc, washington_npc, william_npc, attucks_npc = create_level_objects(
         current_level.get("object_map", []),
         tile_w_px,
         tile_h_px,
@@ -130,6 +179,11 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
     player_right = False
     in_convo = [False]
 
+    #Music
+    tracks = ["Music/Malcolm_Proud_-_Suite_in_G_Major_Z.662_IV._Ground_in_Gamut_(mp3.pm).ogg", "Music/shady-grov-486-01808122008.ogg", "Music/The British Grenadiers fife and drum.ogg", "Music/THE MARINES HYMN; YANKEE DOODLE - MILITARY BAND ENSEMBLE.ogg"]
+    current = 0
+
+    menu.play_track(tracks,current)
     running = True
     while running :
         events = pygame.event.get ( )
@@ -137,37 +191,68 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
         # Clear Screen
         screen.fill ( (129 , 172 , 94) )
         # Player Position Changes
-        if player_down and ( current_player.x, current_player.y + player_movement_speed ) in object_list:
-            player_down = False
-        if player_up  and (current_player.x, current_player.y - player_movement_speed  ) in object_list:
-            player_up = False
-        if player_left and (current_player.x - player_movement_speed, current_player.y) in object_list:
-            player_left = False
-
-        if player_right and (current_player.x + player_movement_speed, current_player.y) in object_list:
-            player_right = False
-        if player_up :
-            current_player.y -= player_movement_speed
-        if player_down :
-            current_player.y += player_movement_speed
-        if player_left :
-            current_player.x -= player_movement_speed
-        if player_right :
-            current_player.x += player_movement_speed
+        player_rect = pygame.Rect(
+            current_player.x,
+            current_player.y,
+            current_player.character_width,
+            current_player.character_height,
+        )
+        if player_down:
+            next_rect = player_rect.move(0, player_movement_speed)
+            if any(next_rect.colliderect(rect) for rect in object_list):
+                player_down = False
+            else:
+                player_rect = next_rect
+                current_player.y = player_rect.y
+        if player_up:
+            next_rect = player_rect.move(0, -player_movement_speed)
+            if any(next_rect.colliderect(rect) for rect in object_list):
+                player_up = False
+            else:
+                player_rect = next_rect
+                current_player.y = player_rect.y
+        if player_left:
+            next_rect = player_rect.move(-player_movement_speed, 0)
+            if any(next_rect.colliderect(rect) for rect in object_list):
+                player_left = False
+            else:
+                player_rect = next_rect
+                current_player.x = player_rect.x
+        if player_right:
+            next_rect = player_rect.move(player_movement_speed, 0)
+            if any(next_rect.colliderect(rect) for rect in object_list):
+                player_right = False
+            else:
+                player_rect = next_rect
+                current_player.x = player_rect.x
         if (
                     locke_npc is not None
-                    and abs(locke_npc.x - current_player.x) <= player_movement_speed
-                    and abs(locke_npc.y - current_player.y) <= player_movement_speed
+                    and abs(locke_npc.x - current_player.x) <= tile_w_px
+                    and abs(locke_npc.y - current_player.y) <= tile_w_px
                 ):
                     in_convo[0] = True
                     in_convo.append ( "locke_npc" ) # type: ignore
         if (
                     washington_npc is not None
-                    and abs(washington_npc.x - current_player.x) <= player_movement_speed
-                    and abs(washington_npc.y - current_player.y) <= player_movement_speed
+                    and abs(washington_npc.x - current_player.x) <= tile_w_px
+                    and abs(washington_npc.y - current_player.y) <= tile_w_px
             ):
             in_convo[0] = True
             in_convo.append ( "washington_npc" ) # type: ignore
+        if (
+                    william_npc is not None
+                    and abs(william_npc.x - current_player.x) <= tile_w_px
+                    and abs(william_npc.y - current_player.y) <= tile_w_px
+            ):
+            in_convo[0] = True
+            in_convo.append ( "william_npc" ) # type: ignore
+        if (
+                    attucks_npc is not None
+                    and abs(attucks_npc.x - current_player.x) <= tile_w_px
+                    and abs(attucks_npc.y - current_player.y) <= tile_w_px
+            ):
+            in_convo[0] = True
+            in_convo.append ( "attucks_npc" ) # type: ignore
         object_map = current_level.get("object_map", [])
         scrap_id = level_ids.get("declaration_scrap")
         player_row = current_player.y // tile_h_px
@@ -187,8 +272,8 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
             tile_list = create_tile_list(tile_map, window_x, window_y, img_assets, level_ids)
             tile_w_px = window_x // len(tile_map[0])
             tile_h_px = window_y // len(tile_map)
-            player_movement_speed = tile_w_px
-            map_objects, object_list, locke_npc, washington_npc = create_level_objects(
+            player_movement_speed = max(1, tile_w_px // 4)
+            map_objects, object_list, locke_npc, washington_npc, william_npc, attucks_npc = create_level_objects(
                 current_level.get("object_map", []),
                 tile_w_px,
                 tile_h_px,
@@ -200,6 +285,8 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
             current_player.x = (len(tile_map[0]) // 2) * tile_w_px
             current_player.y = (len(tile_map) // 2) * tile_h_px
             player_up = player_down = player_left = player_right = False
+            current += 1
+            menu.play_track(tracks,current)
         # Event Loop
         for event in events :
 
@@ -240,6 +327,18 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
                         else :
                             in_convo = [False]
                             washington_npc.convo_index = 0
+                    elif len(in_convo) > 1 and in_convo[1] == "william_npc" and william_npc is not None:
+                        if len ( william_npc.dialogue ) - 1 > william_npc.convo_index :
+                            william_npc.convo_index += 1
+                        else :
+                            in_convo = [False]
+                            william_npc.convo_index = 0
+                    elif len(in_convo) > 1 and in_convo[1] == "attucks_npc" and attucks_npc is not None:
+                        if len ( attucks_npc.dialogue ) - 1 > attucks_npc.convo_index :
+                            attucks_npc.convo_index += 1
+                        else :
+                            in_convo = [False]
+                            attucks_npc.convo_index = 0
 
             # Key Release
             elif event.type == pygame.KEYUP :
@@ -277,14 +376,15 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
         if current_player.x < 0 :
             current_player.x = 0
         #Leaving Screen From Right Side
-        if current_player.x > window_x - player_movement_speed :
-            current_player.x = window_x - player_movement_speed
+        if current_player.x > window_x - tile_w_px :
+            current_player.x = window_x - tile_w_px
         # Leaving Screen From Top
         if current_player.y < 0 :
             current_player.y = 0
         # Leaving Screen From Bottom
-        if current_player.y > window_y - player_movement_speed :
-            current_player.y = window_y - player_movement_speed
+        if current_player.y > window_y - tile_w_px :
+            current_player.y = window_y - tile_w_px
+        current_player.rect.topleft = (current_player.x, current_player.y)
 
         # Drawing Images
 
@@ -296,14 +396,23 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y, tile_w
         # Decorations
         # NPC's and Characters
         screen.blit ( current_player.character_img , (current_player.x , current_player.y) )
-        for _, object_x, object_y, object_image in map_objects:
-            screen.blit(object_image, (object_x, object_y))
+        for object_data  in map_objects:
+            screen.blit(object_data[0], object_data[1])
+        if william_npc is not None and william_npc.character_img is not None:
+            screen.blit(william_npc.character_img, (william_npc.x, william_npc.y))
+        if attucks_npc is not None and attucks_npc.character_img is not None:
+            screen.blit(attucks_npc.character_img, (attucks_npc.x, attucks_npc.y))
+        banner_display(tile_w_px, tile_h_px, banner_font, current)
         # Conversation Banner
         if in_convo[0] == True :
             if in_convo[1] == "locke_npc":
                 entities.text( screen, locke_npc, title_font, body_font, current_player.player_name)
             elif in_convo[1] == "washington_npc":
                 entities.text( screen, washington_npc, title_font, body_font, current_player.player_name)
+            elif in_convo[1] == "william_npc":
+                entities.text( screen, william_npc, title_font, body_font, current_player.player_name)
+            elif in_convo[1] == "attucks_npc":
+                entities.text( screen, attucks_npc, title_font, body_font, current_player.player_name)
         pygame.display.flip ( )
         clock.tick ( 20 )
         await asyncio.sleep(0)
