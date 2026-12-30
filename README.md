@@ -25,3 +25,16 @@ python -m pygbag .
 Then open `http://localhost:8000`.
 
 The GitHub Pages workflow builds and publishes the browser version whenever changes are pushed to `main`.
+
+## Publish changes to GitHub
+
+Install and authenticate the GitHub CLI once with `gh auth login`, then publish
+your local changes with:
+
+```bash
+python3 publish.py --message "Describe your update"
+```
+
+The script publishes changed files to `main`; GitHub Actions then builds and
+deploys the website automatically. Update the play link above in this README
+when you want to change the link shown to visitors.
