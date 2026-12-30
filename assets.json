@@ -1,167 +1,247 @@
 {
-  "window_settings" : {
-    "window_size" : [400,400],
-    "tile_count" : [5,5]
-  },
- "text_assets": {
-  "john_locke_intro": [
-    {
-      "speaker": "John Locke",
-      "text": "Hey there! What's your name?"
-    },
-    {
-      "speaker": "{player_name}",
-      "text": "You can call me {player_name}."
-    },
-    {
-      "speaker": "{player_name}",
-      "text": "Where am I?"
-    },
-    {
-      "speaker": "John Locke",
-      "text": "Right now, we're in a video game set in the 1750's."
-    },
-    {
-      "speaker": "John Locke",
-      "text": "I'm the guy who has to explain the game to you."
-    },
-    {
-      "speaker": "{player_name}",
-      "text": "How do I play?"
-    },
-    {
-      "speaker": "John Locke",
-      "text": "The goal of the game is to collect all the pieces of the Declaration of Independence."
-    },
-    {
-      "speaker": "John Locke",
-      "text": "You can move around using the arrow keys or WASD."
-    },
-    {
-      "speaker": "John Locke",
-      "text": "When you get close to me, you can talk to me and the others by pressing the space bar."
-    },
-    {
-      "speaker": "John Locke",
-      "text": "Good luck!"
-    }
-  ],
-  "washington_dialogue" : [
-    {
-      "speaker" : "{player_name}",
-      "text" : "Who are you?"
-    },
-    {
-      "speaker" : "George Washington",
-      "text" : "I think it tells you above..."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "Why do you look like you're fighting a war?"
-    },
-    {
-      "speaker" :"George Washington",
-      "text" : "Britain and France are at war. I'm the colonel of the Virginia Regiment."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "What do you want to get out of the war?"
-    },
-    {
-      "speaker" : "George Washington",
-      "text" : "The 13 Colonies are short on land. If we win the war, we'll get fresh, arable land!"
-    }
-  ],
-  "franklin_dialogue" : [
-    {
-      "speaker" : "William Franklin",
-      "text" : "Welcome to New Jersey! I'm the govenor here."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "Franklin as in... Benjamin Franklin?"
-    },
-    {
-      "speaker" :"William Franklin",
-      "text" : "Yes, although I'm not too proud of that side of the family."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "Why?"
-    },
-    {
-      "speaker" : "William Franklin",
-      "text" : "I'm his illegitimate child. During the Revolutionary War, I was imprisoned on June 1776, but my father did nothing to help me."
-    },
-    {
-      "speaker" : "William Franklin",
-      "text" : "After the war, I tried to mend things - but he turned the blame on me and left me nothing in his will."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "Did you do anything meaningful after that?"
-    },
-    {
-      "speaker" : "William Franklin",
-      "text" : "After the war, all staunch Loyalists were exiled to Britain, and the Patriots took our land."
-    },
-    {
-      "speaker" : "William Franklin",
-      "text" : "I pettioned the Crown to compensate for Loyalist losses to get back on my feet."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "If you could change one thing about what happened during the war, what would it be?"
-    },
-    {
-      "speaker" : "William Franklin",
-      "text" : "I would make amends with my father. Even though we ha our differences, we still loved each other."
-    }
-  ],
-  "attucks_dialogue" : [
-    {
-      "speaker" : "{player_name}",
-      "text" : "Here we go again..."
-    },
-    {
-      "speaker" : "Crispus Attucks",
-      "text" : "..."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "I'm in a city... why is it so quiet?"
-    },
-    {
-      "speaker" : "Crispus Attucks",
-      "text" : "You can blame that on those Redcoats. They take up jobs, draft us into their armies, and make it impossible to survive."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "Why are they there in the first place?"
-    },
-    {
-      "speaker" : "Crispus Attucks",
-      "text" : "Britain tried to extort the 13 Colonies, making us pay through our noses to finance their endless wars."
-    },
-    {
-      "speaker" : "{player_name}",
-      "text" : "Why are you in this alleyway in the first place?"
-    },
-    {
-      "speaker" : "Crispus Attucks",
-      "text" : "There's a group of Redcoats who'll pass through here soon. Me and my buddies are waiting to have a little snowball fight with them."
-    },
-    {
-      "speaker" : "Narrator",
-      "text" : "They waited, and the Redcoats finally came out. You stayed in the alley, hiding."
-    },
-    {
-      "speaker" : "Narrator",
-      "text" : "You hear a thud, then gunshots. When you come out, Crispus is dead."
-    }
-  ]
-}
-,"img_assets": {
+    "window_settings" : {
+      "window_size" : [400,400],
+      "tile_count" : [5,5]
+      },
+    "text_assets": {
+      "john_locke_intro": [
+      {
+        "speaker": "John Locke",
+        "text": "Hey there! What's your name?"
+      },
+      {
+        "speaker": "{player_name}",
+        "text": "You can call me {player_name}."
+      },
+      {
+        "speaker": "{player_name}",
+        "text": "Where am I?"
+      },
+      {
+        "speaker": "John Locke",
+        "text": "Right now, we're in a video game set in the 1750's."
+      },
+      {
+        "speaker": "John Locke",
+        "text": "I'm the guy who has to explain the game to you."
+      },
+      {
+        "speaker": "{player_name}",
+        "text": "How do I play?"
+      },
+      {
+        "speaker": "John Locke",
+        "text": "The goal of the game is to collect all the pieces of the Declaration of Independence."
+      },
+      {
+        "speaker": "John Locke",
+        "text": "You can move around using the arrow keys or WASD."
+      },
+      {
+        "speaker": "John Locke",
+        "text": "When you get close to me, you can talk to me and the others by pressing the space bar."
+      },
+      {
+        "speaker": "John Locke",
+        "text": "Good luck!"
+      }
+    ],
+    "washington_dialogue" : [
+      {
+        "speaker" : "{player_name}",
+       "text" : "Who are you?"
+      },
+      {
+        "speaker" : "George Washington",
+        "text" : "I think it tells you above..."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Why do you look like you're fighting a war?"
+      },
+      {
+        "speaker" :"George Washington",
+        "text" : "Britain and France are at war. I'm the colonel of the Virginia Regiment."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "What do you want to get out of the war?"
+      },
+      {
+        "speaker" : "George Washington",
+        "text" : "The 13 Colonies are short on land. If we win the war, we'll get fresh, arable land!"
+      }
+    ],
+    "franklin_dialogue" : [
+      {
+        "speaker" : "William Franklin",
+        "text" : "Welcome to New Jersey! I'm the govenor here."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Franklin as in... Benjamin Franklin?"
+      },
+      {
+        "speaker" :"William Franklin",
+        "text" : "Yes, although I'm not too proud of that side of the family."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Why?"
+      },
+      {
+        "speaker" : "William Franklin",
+        "text" : "I'm his illegitimate child. During the Revolutionary War, I was imprisoned on June 1776, but my father did nothing to help me."
+      },
+      {
+        "speaker" : "William Franklin",
+        "text" : "After the war, I tried to mend things - but he turned the blame on me and left me nothing in his will."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Did you do anything meaningful after that?"
+      },
+      {
+        "speaker" : "William Franklin",
+        "text" : "After the war, all staunch Loyalists were exiled to Britain, and the Patriots took our land."
+      },
+      {
+        "speaker" : "William Franklin",
+        "text" : "I pettioned the Crown to compensate for Loyalist losses to get back on my feet."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "If you could change one thing about what happened during the war, what would it be?"
+      },
+      {
+       "speaker" : "William Franklin",
+        "text" : "I would make amends with my father. Even though we ha our differences, we still loved each other."
+      }
+    ],
+    "attucks_dialogue" : [
+      {
+        "speaker" : "{player_name}",
+        "text" : "Here we go again..."
+      },
+      {
+        "speaker" : "Crispus Attucks",
+        "text" : "..."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "I'm in a city... why is it so quiet?"
+      },
+      {
+        "speaker" : "Crispus Attucks",
+        "text" : "You can blame that on those Redcoats. They take up jobs, draft us into their armies, and make it impossible to survive."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Why are they there in the first place?"
+      },
+      {
+        "speaker" : "Crispus Attucks",
+        "text" : "Britain tried to extort the 13 Colonies, making us pay through our noses to finance their endless wars."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Why are you in this alleyway in the first place?"
+      },
+      {
+        "speaker" : "Crispus Attucks",
+        "text" : "There's a group of Redcoats who'll pass through here soon. Me and my buddies are waiting to have a little snowball fight with them."
+      },
+      {
+        "speaker" : "Narrator",
+        "text" : "They waited, and the Redcoats finally came out. You stayed in the alley, hiding."
+      },
+      {
+        "speaker" : "Narrator",
+        "text" : "You hear a thud, then gunshots. When you come out, Crispus is dead."
+      }
+    ],
+    "wheatley_dialogue" : [
+        {
+        "speaker" : "{player_name}",
+        "text" : "Who are you?"
+      },
+      {
+        "speaker" : "Phillis Wheatley",
+        "text" : "I'm Phillis Wheatley, a poet and slave."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Do you know Crispus Attucks or George Washington?"
+      },
+      {
+        "speaker" : "Phillis Wheatley",
+        "text" : "Well, I know of them. I wrote a letter to George Washington and a poem about Crispus Attucks."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "How'd you become a poet if you were born a slave?"
+      },
+      {
+        "speaker" : "Phillis Wheatley",
+        "text" : "I arrived in America at 7, and had was bought by John and Susanna Wheatley. I was educated and published my first poem at the age of 14."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Can you tell me about one of your poems?"
+      },
+      {
+        "speaker" : "Phillis Wheatley",
+        "text" : "After the Boston Massacre, I wrote 'On the Affray in King's Street, on the Evening of the 5th of March', which railed against the loss of american lives."
+      },
+      {
+        "speaker" : "Phillis Wheatley",
+        "text" : "It featured Crispus Attucks."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "It's been nice talking to you."
+      }
+    ],
+    "cornwallis_dialogue" : [
+      {
+        "speaker" : "{player_name}",
+        "text" : "Who are you?"
+      },
+      {
+        "speaker" : "Lord Cornwallis",
+        "text" : "I'm Lord Cornwallis, a British general."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Why do you look so sad?"
+      },
+      {
+        "speaker" : "Lord Cornwallis",
+        "text" : "I was sent here to fight the Patriots and take back the colonies for Britain, but I was defeated at the Battle of Yorktown. Now, I'm surrendering to George Washington."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Back at the Boston Massacre, the British were extremely powerful. What happened to them?"
+      },
+      {
+        "speaker" : "Lord Cornwallis",
+        "text" : "We were about to win the war, but George Washington kept pushing his troops forward. We kept losing ground and changing tactics. Eventually, we were surrounded at Yorktown and had to surrender."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "What happened to you after the war?"
+      },
+      {
+        "speaker" : "Lord Cornwallis",
+        "text" : "I went to India, where I started a new era of colonialism. I was appointed Governor-General of India, and I helped expand the British Empire."
+      },
+      {
+        "speaker" : "{player_name}",
+        "text" : "Thanks for your time, Lord Cornwallis."
+      }
+    ]
+  }
+,"img_assets" : {
     "banner_image": [
       "Tiny Swords (Free Pack)/UI Elements/UI Elements/Banners/DeclarationPartsBanner.png",
       0,0,248,104
@@ -198,6 +278,14 @@
       "Tiny Swords (Free Pack)/Units/Black Units/phillis_wheatley_pixel.png",
       0,0,64,64
     ],
+    "cornwallis_image": [
+      "Tiny Swords (Free Pack)/Units/Red Units/Monk/Idle.png",
+      64, 64, 64, 80
+    ],
+    "formal_washington_image": [
+      "Tiny Swords (Free Pack)/Units/Blue Units/Monk/Idle.png",
+      64, 64, 64, 80
+    ],
     "plant_image": [
       "Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe1.png",
       0, 0, 90, 90
@@ -226,8 +314,8 @@
       "Tiny Swords (Free Pack)/Buildings/Red Buildings/Archery.png",
       0, 0, 192, 256
     ]
-      },
-  "levels": {
+  },
+"levels": {
   "ids": {
     "ground": 0,
     "water": 1,
@@ -240,7 +328,10 @@
     "banner" : 8,
     "william": 9,
     "archery_hut": 10,
-    "attucks" : 11
+    "attucks" : 11,
+    "wheatley": 12,
+    "formal_washington": 13,
+    "cornwallis": 14
   },
   "level_1": {
     "tile_map": [
@@ -289,22 +380,70 @@
       [6, null, 10, null, null],
       [null, null, null, 6, 7]
     ]
-  },
-  "level_4" : {
-    "tile_map": [
-      [0, 0, 1, 1, 0],
-      [0, 1, 1, 1, 0],
-      [0, 0, 0, 0, 0],
-      [2, 2, 0, 0, 0],
-      [0, 2, 0, 0, 0]
-    ],
-    "object_map": [
-      [6, null, 6, 8, null],
-      [null, 10, null, null, 6],
-      [null, null, null, null, null],
-      [6, null, 11, null, null],
-      [null, null, null, 6, 7]
-    ]
+    },
+    "level_4" : {
+      "tile_map": [
+        [0, 0, 1, 1, 0],
+        [0, 1, 1, 1, 0],
+        [0, 0, 0, 0, 0],
+        [2, 2, 0, 0, 0],
+        [0, 2, 0, 0, 0]
+      ],
+      "object_map": [
+        [6, null, 6, 8, null],
+        [null, 10, null, null, 6],
+        [null, null, null, null, null],
+        [6, null, 11, null, null],
+        [null, null, null, 6, 7]
+      ]
+    },
+    "level_5": {
+      "tile_map": [
+        [0, 0, 1, 1, 0],
+        [0, 1, 1, 1, 0],
+        [0, 0, 0, 0, 0],
+        [2, 2, 0, 0, 0],
+        [0, 2, 0, 0, 0]
+      ],
+      "object_mapa": [
+        [6, null, 6, 8, null],
+        [12, 10, null, null, 6],
+        [null, null, null, null, null],
+        [6, null, null, null, null],
+        [null, null, null, 6, 7]
+      ]
+    },
+    "level_6": {
+      "tile_map": [
+        [0, 0, 0, 0, 0],
+        [0, 1, 1, 1, 0],
+        [0, 0, 0, 0, 0],
+        [2, 2, 0, 0, 0],
+        [0, 2, 0, 0, 0]
+      ],
+      "object_map": [
+        [null, 13, 14, null, null],
+        [null, 10, null, null, 6],
+        [6, null, null, null, null],
+        [null, null, null, null, null],
+        [null, null, null, 6, 7]
+      ]
+    },
+    "level_7" : {
+      "tile_map": [
+        [0, 0, 1, 1, 0],
+        [0, 1, 1, 1, 0],
+        [0, 0, 0, 0, 0],
+        [2, 2, 0, 0, 0],
+        [0, 2, 0, 0, 0]
+      ],
+      "object_map": [
+        [6, null, 6, 8, null],
+        [null, null, null, null, null],
+        [null, null, null, null, null],
+        [6, null, null, null, null],
+        [null, null, null, 6, 7]
+      ]
+    }
   }
-}
 }
