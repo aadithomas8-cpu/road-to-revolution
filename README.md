@@ -38,3 +38,17 @@ python3 publish.py --message "Describe your update"
 The script publishes changed files to `main`, refreshes the README's
 cache-busting play link, and lets GitHub Actions deploy the website
 automatically.
+
+## AI Use Acknowledgement
+
+ - Assets + Audio: 0% AI
+ - assets.json: 0% AI
+ - menu.py: 20% AI (made pygbag compatible)
+ - entities.py: 0% AI
+ - loader.py: 0% AI
+ - game.py: 20% AI (added more sprites using existing human-written format)
+
+## Credits
+
+https://pixelfrog-assets.itch.io/tiny-swords
+https://www.geeksforgeeks.org/python/python-programming-language-tutorial/
