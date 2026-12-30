@@ -50,5 +50,5 @@ automatically.
 
 ## Credits
 
-https://pixelfrog-assets.itch.io/tiny-swords
-https://www.geeksforgeeks.org/python/python-programming-language-tutorial/
+- https://pixelfrog-assets.itch.io/tiny-swords
+- https://www.geeksforgeeks.org/python/python-programming-language-tutorial/
