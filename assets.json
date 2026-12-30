@@ -71,9 +71,101 @@
       "speaker" : "George Washington",
       "text" : "The 13 Colonies are short on land. If we win the war, we'll get fresh, arable land!"
     }
+  ],
+  "franklin_dialogue" : [
+    {
+      "speaker" : "William Franklin",
+      "text" : "Welcome to New Jersey! I'm the govenor here."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "Franklin as in... Benjamin Franklin?"
+    },
+    {
+      "speaker" :"William Franklin",
+      "text" : "Yes, although I'm not too proud of that side of the family."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "Why?"
+    },
+    {
+      "speaker" : "William Franklin",
+      "text" : "I'm his illegitimate child. During the Revolutionary War, I was imprisoned on June 1776, but my father did nothing to help me."
+    },
+    {
+      "speaker" : "William Franklin",
+      "text" : "After the war, I tried to mend things - but he turned the blame on me and left me nothing in his will."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "Did you do anything meaningful after that?"
+    },
+    {
+      "speaker" : "William Franklin",
+      "text" : "After the war, all staunch Loyalists were exiled to Britain, and the Patriots took our land."
+    },
+    {
+      "speaker" : "William Franklin",
+      "text" : "I pettioned the Crown to compensate for Loyalist losses to get back on my feet."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "If you could change one thing about what happened during the war, what would it be?"
+    },
+    {
+      "speaker" : "William Franklin",
+      "text" : "I would make amends with my father. Even though we ha our differences, we still loved each other."
+    }
+  ],
+  "attucks_dialogue" : [
+    {
+      "speaker" : "{player_name}",
+      "text" : "Here we go again..."
+    },
+    {
+      "speaker" : "Crispus Attucks",
+      "text" : "..."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "I'm in a city... why is it so quiet?"
+    },
+    {
+      "speaker" : "Crispus Attucks",
+      "text" : "You can blame that on those Redcoats. They take up jobs, draft us into their armies, and make it impossible to survive."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "Why are they there in the first place?"
+    },
+    {
+      "speaker" : "Crispus Attucks",
+      "text" : "Britain tried to extort the 13 Colonies, making us pay through our noses to finance their endless wars."
+    },
+    {
+      "speaker" : "{player_name}",
+      "text" : "Why are you in this alleyway in the first place?"
+    },
+    {
+      "speaker" : "Crispus Attucks",
+      "text" : "There's a group of Redcoats who'll pass through here soon. Me and my buddies are waiting to have a little snowball fight with them."
+    },
+    {
+      "speaker" : "Narrator",
+      "text" : "They waited, and the Redcoats finally came out. You stayed in the alley, hiding."
+    },
+    {
+      "speaker" : "Narrator",
+      "text" : "You hear a thud, then gunshots. When you come out, Crispus is dead."
+    }
   ]
 }
 ,"img_assets": {
+    "banner_image": [
+      "Tiny Swords (Free Pack)/UI Elements/UI Elements/Banners/DeclarationPartsBanner.png",
+      0,0,248,104
+    ],
     "dirt_image": [
       "Tiny Swords (Free Pack)/Terrain/Tileset/Tilemap_color1.png",
       0, 0, 189, 189
@@ -94,9 +186,17 @@
       "Tiny Swords (Free Pack)/Units/Blue Units/Warrior/Warrior_Idle.png",
       0, 0, 80, 80
     ],
-    "will_franklin_image": [
+    "william_image": [
       "Tiny Swords (Free Pack)/Units/Red Units/Archer/Archer_Idle.png",
-      0, 0, 80, 80
+      64, 64, 64, 64
+    ],
+    "attucks_image" :[
+      "Tiny Swords (Free Pack)/Units/Black Units/crispus_attucks_pixel.png",
+      0,0,64,64
+    ],
+    "wheatley_image" :[
+      "assets/phillis_wheatley/phillis_wheatley_pixel.png",
+      0,0,64,64
     ],
     "plant_image": [
       "Tiny Swords (Free Pack)/Terrain/Decorations/Bushes/Bushe1.png",
@@ -107,12 +207,24 @@
       0, 0, 554, 554
     ],
     "scrap_image": [
-      "Tiny Swords (Free Pack)/Terrain/Decorations/independence_scrap.png",
+      "Tiny Swords (Free Pack)/Terrain/Decorations/Currencies/independence_scrap.png",
       0, 0, 295, 295
+    ],
+    "scroll_image" : [
+      "Tiny Swords (Free Pack)/Terrain/Decorations/Currencies/independence_scroll.png",
+      0,0,800,800
     ],
     "church_image": [
       "Tiny Swords (Free Pack)/Buildings/Yellow Buildings/Monastery.png",
       0, 0, 320, 320
+    ],
+    "archery_hut_image": [
+      "Tiny Swords (Free Pack)/Buildings/Red Buildings/Archery.png",
+      0, 0, 256, 256
+    ], 
+    "archery_image": [
+      "Tiny Swords (Free Pack)/Buildings/Red Buildings/Archery.png",
+      0, 0, 256, 256
     ]
       },
   "levels": {
@@ -124,7 +236,11 @@
     "washington": 4,
     "building": 5,
     "plant": 6,
-    "declaration_scrap": 7
+    "declaration_scrap": 7,
+    "banner" : 8,
+    "william": 9,
+    "archery_hut": 10,
+    "attucks" : 11
   },
   "level_1": {
     "tile_map": [
@@ -135,7 +251,7 @@
       [0, 0, 0, 0, 0]
     ],
     "object_map": [
-      [6, null, null, null, 6],
+      [6, null, null, 8, null],
       [null, 5, null, null, null],
       [null, null, null, 3, null],
       [null, 6, null, null, 5],
@@ -144,14 +260,14 @@
   },
   "level_2": {
     "tile_map": [
-      [0, 1, 1, 0, 0],
+      [0, 1, 0, 0, 0],
       [0, 0, 1, 0, 2],
       [0, 0, 0, 0, 2],
       [1, 0, 0, 0, 0],
       [1, 0, 0, 0, 0]
     ],
     "object_map": [
-      [null, null, null, 6, null],
+      [null, null, null, 8, null],
       [null, 5, null, null, null],
       [null, null, null, null, null],
       [null, null, 6, null, null],
@@ -161,18 +277,34 @@
   "level_3": {
     "tile_map": [
       [0, 0, 1, 1, 0],
-      [0, 0, 0, 1, 0],
-      [2, 0, 0, 0, 0],
-      [2, 0, 1, 0, 0],
-      [0, 0, 0, 0, 0]
+      [0, 1, 1, 1, 0],
+      [0, 0, 0, 0, 0],
+      [2, 2, 0, 0, 0],
+      [0, 2, 0, 0, 0]
     ],
     "object_map": [
-      [6, null, null, null, null],
-      [null, null, null, null, null],
-      [null, null, null, null, null],
-      [null, null, null, null, null],
-      [null, null, null, null, 7]
+      [6, null, 6, 8, null],
+      [null, 10, null, null, 6],
+      [null, null, null, 9, null],
+      [6, null, 10, null, null],
+      [null, null, null, 6, 7]
     ]
-}
+  },
+  "level_4" : {
+    "tile_map": [
+      [0, 0, 1, 1, 0],
+      [0, 1, 1, 1, 0],
+      [0, 0, 0, 0, 0],
+      [2, 2, 0, 0, 0],
+      [0, 2, 0, 0, 0]
+    ],
+    "object_map": [
+      [6, null, 6, 8, null],
+      [null, 10, null, null, 6],
+      [null, null, null, null, null],
+      [6, null, 11, null, null],
+      [null, null, null, 6, 7]
+    ]
+  }
 }
 }
