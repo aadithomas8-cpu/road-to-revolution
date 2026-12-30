@@ -9,7 +9,7 @@ def play_track(tracks, index, fade_ms=500):
 
 def image_format(filename, x, y, width, height, tile_width, tile_height):
     raw_image = pygame.image.load(str(filename))
-    cropped_image = raw_image.subsurface(x,y,width, height)
+    cropped_image = raw_image.subsurface(pygame.Rect(x, y, width, height))
     return pygame.transform.scale(cropped_image,(tile_width, tile_height))
 
 
