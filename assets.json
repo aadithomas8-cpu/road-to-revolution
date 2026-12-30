@@ -354,15 +354,15 @@
     ],
     "church_image": [
       "Tiny Swords (Free Pack)/Buildings/Yellow Buildings/Monastery.png",
-      0, 0, 320, 320
+      0, 0, 192, 320
     ],
     "archery_hut_image": [
       "Tiny Swords (Free Pack)/Buildings/Red Buildings/Archery.png",
-      0, 0, 256, 256
+      0, 0, 192, 256
     ], 
     "archery_image": [
       "Tiny Swords (Free Pack)/Buildings/Red Buildings/Archery.png",
-      0, 0, 256, 256
+      0, 0, 192, 256
     ]
   },
 "levels": {
