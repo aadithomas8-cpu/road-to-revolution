@@ -9,7 +9,13 @@ def play_track(tracks, index, fade_ms=500):
 
 def image_format(filename, x, y, width, height, tile_width, tile_height):
     raw_image = pygame.image.load(str(filename))
-    cropped_image = raw_image.subsurface(pygame.Rect(x, y, width, height))
+    crop_rect = pygame.Rect(x, y, width, height)
+    try:
+        cropped_image = raw_image.subsurface(crop_rect)
+    except ValueError as error:
+        raise ValueError(
+            f"Image crop {crop_rect} exceeds {filename!s} bounds {raw_image.get_size()}"
+        ) from error
     return pygame.transform.scale(cropped_image,(tile_width, tile_height))
 
 
