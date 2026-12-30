@@ -2,7 +2,7 @@
 
 ## Play the game
 
-**[▶ Play Road to Revolution in your browser](https://aadithomas8-cpu.github.io/road-to-revolution/?v=ee87e5e1b12b)**
+**[▶ Play Road to Revolution in your browser](https://aadithomas8-cpu.github.io/road-to-revolution/?v=0cbe2febbfc3)**
 
 No download, installation, or coding is needed. On the game page, select **Play Game**, enter a name, and press **Enter**.
 

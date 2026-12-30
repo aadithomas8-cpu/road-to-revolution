@@ -6,8 +6,19 @@ def play_track(tracks, index, fade_ms=500):
         pygame.mixer.music.load(tracks[index])
         pygame.mixer.music.play(loops=-1, fade_ms=fade_ms)
 
-def quit_game() :
-    return
+def quit_game(screen):
+    title_font = pygame.font.Font(None, 36)
+    message_font = pygame.font.Font(None, 24)
+    screen.fill((0, 0, 0))
+    title = title_font.render("Thanks for playing!", True, (255, 255, 255))
+    message = message_font.render(
+        "You can close this browser tab.", True, (255, 255, 255)
+    )
+    screen.blit(title, title.get_rect(center=(200, 150)))
+    screen.blit(message, message.get_rect(center=(200, 210)))
+    pygame.display.flip()
+
+
 async def end_game(screen):
     title_font = pygame.font.Font(None, 36)
     message_font = pygame.font.Font(None, 24)
@@ -66,6 +77,7 @@ async def start_menu(screen) :
                 if play_rect.collidepoint(position):
                     return True
                 if quit_rect.collidepoint(position):
+                    quit_game(screen)
                     return False
 
         screen.fill ( (0 , 0 , 0) )
