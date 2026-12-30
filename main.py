@@ -20,7 +20,6 @@ async def main():
     pygame.init()
     os.chdir(BASE_DIR)
     asset_dict = await loader.asset_compactor( BASE_DIR / "assets.json")
-
     game_window = pygame.display.set_mode(asset_dict["window_settings"]["window_size"], pygame.RESIZABLE | pygame.SCALED)
     pygame.display.set_caption("Road to Revolution")
     if not await menu.start_menu(game_window):
@@ -32,8 +31,6 @@ async def main():
         asset_dict,
         asset_dict["window_settings"]["window_size"][0],
         asset_dict["window_settings"]["window_size"][1],
-        asset_dict["window_settings"]["tile_count"][0],
-        asset_dict["window_settings"]["tile_count"][1],
     )
 if __name__ == "__main__":
     asyncio.run(main())
