@@ -92,8 +92,11 @@ class npc(character):
         self.player_name = player_name
 
 # Text Class
-def text(screen, npc, title_font, body_font, player_name):
+def text(screen, npc, title_font, body_font, player_name, player_rect):
     banner_rect = pygame.Rect ( 10 , 300 , 420 , 90 )
+    if banner_rect.colliderect(player_rect):
+        banner_rect.top = 10
+
     # Inside of Banner BG
     convo_title_text = npc.dialogue[npc.convo_index]["speaker"]
     convo_body_text = npc.dialogue[npc.convo_index]["text"]
@@ -104,9 +107,9 @@ def text(screen, npc, title_font, body_font, player_name):
     title_text = title_font.render ( convo_title_text , True , (255 , 255 , 255),wraplength= 350 )
     body_text = body_font.render ( convo_body_text , True , (255 , 255 , 255),wraplength=350 )
     title_textRect = title_text.get_rect ( )
-    title_textRect.center = (220 , 325)
+    title_textRect.center = (banner_rect.centerx, banner_rect.top + 25)
     body_textRect = body_text.get_rect ( )
-    body_textRect.center = (220 , 360)
+    body_textRect.center = (banner_rect.centerx, banner_rect.top + 60)
     pygame.draw.rect ( screen , (30 , 30 , 30) , banner_rect )
     screen.blit ( title_text , title_textRect )
     screen.blit ( body_text , body_textRect )

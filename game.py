@@ -29,6 +29,22 @@ def create_tile_list(tile_map, window_x, window_y, img_assets, level_ids):
         for row in range(rows)
     ]
 
+def banner_display(screen, img_assets, tile_w_px, tile_h_px, font, scroll_val, year_val=0):
+    banner_img_file = img_assets["banner_image"]
+    scroll_banner = pygame.transform.scale(banner_img_file, (tile_w_px * 2, tile_h_px))
+    year_banner = pygame.transform.flip(scroll_banner, True, False)
+    scroll_img_file = img_assets["scroll_image"]
+    scroll_formatted = pygame.transform.scale(
+        scroll_img_file, (tile_w_px - 50, tile_h_px - 50)
+    )
+    scroll_value = font.render(f"{scroll_val}/7", True, (0, 0, 0))
+    year_value = font.render(f"{year_val}", True, (0, 0, 0))
+    screen.blit(scroll_banner, (tile_w_px * 3, 0))
+    screen.blit(year_banner, (0, 0))
+    screen.blit(scroll_formatted, (tile_w_px * 3 + 20, 10))
+    screen.blit(scroll_value, (tile_w_px * 4, 10))
+    screen.blit(year_value, (tile_w_px, 0))
+
 
 def create_level_objects(object_map, tile_w_px, tile_h_px, level_ids, img_assets, text_assets, player_name):
     object_ids = {
@@ -42,8 +58,8 @@ def create_level_objects(object_map, tile_w_px, tile_h_px, level_ids, img_assets
         level_ids["bunker_soldier"],
         level_ids["building"],
         level_ids["plant"],
-        level_ids["declaration_scrap"],
         level_ids["banner"],
+        level_ids["declaration_scrap"],
         level_ids["archery_hut"]
     }
     solid_ids = {
@@ -56,8 +72,8 @@ def create_level_objects(object_map, tile_w_px, tile_h_px, level_ids, img_assets
         level_ids["cornwallis"],
         level_ids["bunker_soldier"],
         level_ids["building"],
-        level_ids["banner"],
         level_ids["archery_hut"],
+        level_ids["banner"],
     }
     map_objects = []
     solid_positions = []
@@ -86,7 +102,8 @@ def create_level_objects(object_map, tile_w_px, tile_h_px, level_ids, img_assets
                 level_ids["cornwallis"],
                 level_ids["bunker_soldier"],
                 level_ids["locke"],
-                level_ids["washington"]
+                level_ids["washington"],
+                level_ids["banner"],
             }:
                 map_objects.append((image, pygame.Rect(x,y,tile_w_px, tile_h_px)))
             if object_id in solid_ids: 
@@ -177,7 +194,7 @@ def create_level_objects(object_map, tile_w_px, tile_h_px, level_ids, img_assets
                         img_assets,
                     )
                 if object_id == level_ids["banner"]:
-                    solid_positions.append(pygame.Rect(x,y,tile_w_px*2,tile_h_px))
+                    solid_positions.append(pygame.Rect(x, y, tile_w_px * 2, tile_h_px))
 
 
     return map_objects, solid_positions, locke_npc,washington_npc,william_npc,attucks_npc,wheatley_npc,cornwallis_npc,bunker_soldier_npc
@@ -185,15 +202,6 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
     img_assets = comp_assets["img_assets"]
     text_assets = comp_assets["text_assets"]
 
-    def banner_display(tile_w_px, tile_h_px, font, collected_val):
-        banner_img_file = img_assets["banner_image"]
-        banner_formatted = pygame.transform.scale(banner_img_file,(tile_w_px*2, tile_h_px))
-        scroll_img_file = img_assets["scroll_image"]
-        scroll_formatted = pygame.transform.scale(scroll_img_file, (tile_w_px - 50, tile_h_px - 50))
-        value = font.render(f"{collected_val}/7", True, (0, 0, 0))
-        screen.blit(banner_formatted, (tile_w_px*3, 0))
-        screen.blit(scroll_formatted, (tile_w_px*3 + 20, 10))
-        screen.blit(value, (tile_w_px *4, 10))
     # Clock Setup
     clock = pygame.time.Clock ( )
     title_font = pygame.font.Font ( None , 20 )
@@ -342,8 +350,9 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
             and object_map[player_row][player_col] == scrap_id
         ):
             object_map[player_row][player_col] = None
-            if current+ 1 < len(level_names):
-                current += 1
+            print(current)
+            current += 1
+            if current < len(level_names):
                 current_level_name = level_names[current]
                 current_level = level_maps[current_level_name]
                 tile_map = current_level["tile_map"]
@@ -351,15 +360,15 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
                 tile_w_px = window_x // len(tile_map[0])
                 tile_h_px = window_y // len(tile_map)
                 player_movement_speed = max(1, tile_w_px // 4)
-                map_objects, object_list, locke_npc, washington_npc, william_npc, attucks_npc, wheatley_npc, cornwallis_npc, bunker_soldier_npc = create_level_objects(
-                    current_level.get("object_map", []),
-                    tile_w_px,
-                    tile_h_px,
-                    level_ids,
-                    img_assets,
-                    text_assets,
-                    player_name,
-                )
+                map_objects, solid_positions, locke_npc,washington_npc,william_npc,attucks_npc,wheatley_npc,cornwallis_npc,bunker_soldier_npc = create_level_objects(
+                        current_level.get("object_map", []),
+                        tile_w_px,
+                        tile_h_px,
+                        level_ids,
+                        img_assets,
+                        text_assets,
+                        player_name,
+                    )
                 current_player.x = (len(tile_map[0]) // 2) * tile_w_px
                 current_player.y = (len(tile_map) // 2) * tile_h_px
                 player_up = player_down = player_left = player_right = False
@@ -367,7 +376,6 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
                 music_index = (music_index + 1) % len(tracks)
                 menu.play_track(tracks,music_index)
             elif current == len(level_names):
-                print("a")
                 await menu.end_game(screen)
                 
         # Event Loop
@@ -502,7 +510,6 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
         if locke_npc is not None and locke_npc.character_img is not None:
             screen.blit(locke_npc.character_img, (locke_npc.x, locke_npc.y))
         if washington_npc is not None and washington_npc.character_img is not None:
-            print(washington_npc.character_img, (washington_npc.x, washington_npc.y))
             screen.blit(washington_npc.character_img,(washington_npc.x, washington_npc.y))
         if william_npc is not None and william_npc.character_img is not None:
             screen.blit(william_npc.character_img, (william_npc.x, william_npc.y))
@@ -514,23 +521,31 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
             screen.blit(cornwallis_npc.character_img, (cornwallis_npc.x, cornwallis_npc.y))
         if bunker_soldier_npc is not None and bunker_soldier_npc.character_img is not None:
             screen.blit(bunker_soldier_npc.character_img, (bunker_soldier_npc.x, bunker_soldier_npc.y))
-        banner_display(tile_w_px, tile_h_px, banner_font, current)
+        banner_display(
+            screen,
+            img_assets,
+            tile_w_px,
+            tile_h_px,
+            banner_font,
+            current + 1,
+            current_level["year_value"],
+        )
         # Conversation Banner
         if in_convo[0] == True :
             if in_convo[1] == "locke_npc":
-                entities.text( screen, locke_npc, title_font, body_font, current_player.player_name)
+                entities.text( screen, locke_npc, title_font, body_font, current_player.player_name, current_player.rect)
             elif in_convo[1] == "washington_npc":
-                entities.text( screen, washington_npc, title_font, body_font, current_player.player_name)
+                entities.text( screen, washington_npc, title_font, body_font, current_player.player_name, current_player.rect)
             elif in_convo[1] == "william_npc":
-                entities.text( screen, william_npc, title_font, body_font, current_player.player_name)
+                entities.text( screen, william_npc, title_font, body_font, current_player.player_name, current_player.rect)
             elif in_convo[1] == "attucks_npc":
-                entities.text( screen, attucks_npc, title_font, body_font, current_player.player_name)
+                entities.text( screen, attucks_npc, title_font, body_font, current_player.player_name, current_player.rect)
             elif in_convo[1] == "wheatley_npc":
-                entities.text( screen, wheatley_npc, title_font, body_font, current_player.player_name)
+                entities.text( screen, wheatley_npc, title_font, body_font, current_player.player_name, current_player.rect)
             elif in_convo[1] == "cornwallis_npc":
-                entities.text( screen, cornwallis_npc, title_font, body_font, current_player.player_name)
+                entities.text( screen, cornwallis_npc, title_font, body_font, current_player.player_name, current_player.rect)
             elif in_convo[1] == "bunker_soldier_npc":
-                entities.text(screen, bunker_soldier_npc, title_font, body_font, current_player.player_name)
+                entities.text(screen, bunker_soldier_npc, title_font, body_font, current_player.player_name, current_player.rect)
         pygame.display.flip ( )
         clock.tick ( 20 )
         await asyncio.sleep(0)

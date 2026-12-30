@@ -115,7 +115,7 @@
       },
       {
        "speaker" : "William Franklin",
-        "text" : "I would make amends with my father. Even though we ha our differences, we still loved each other."
+        "text" : "I would make amends with my father. Even though we had our differences, we still loved each other."
       }
     ],
     "attucks_dialogue" : [
@@ -145,7 +145,7 @@
       },
       {
         "speaker" : "{player_name}",
-        "text" : "Why are you in this alleyway in the first place?"
+        "text" : "Why are you in this alleyway?"
       },
       {
         "speaker" : "Crispus Attucks",
@@ -191,7 +191,7 @@
       },
       {
         "speaker" : "Phillis Wheatley",
-        "text" : "After the Boston Massacre, I wrote 'On the Affray in King's Street, on the Evening of the 5th of March', which railed against the loss of american lives."
+        "text" : "After the Boston Massacre, I wrote 'On the Affray in King's Street, on the Evening of the 5th of March', which railed against the loss of American lives."
       },
       {
         "speaker" : "Phillis Wheatley",
@@ -385,6 +385,7 @@
     "bunker_soldier": 15
   },
   "level_1": {
+    "year_value" : 1689,
     "tile_map": [
       [0, 0, 0, 1, 1],
       [0, 0, 0, 0, 1],
@@ -393,108 +394,114 @@
       [0, 0, 0, 0, 0]
     ],
     "object_map": [
-      [6, null, null, 8, null],
-      [null, 5, null, null, null],
-      [null, null, null, 3, null],
-      [null, 6, null, null, 5],
-      [null, null, null, null, 7]
+      [8, null, null, null, 8],
+      [null, 6, 5, null, null],
+      [null, null, null, 3, 6],
+      [10, null, null, 6, null],
+      [null, 6, null, null, 7]
     ]
   },
   "level_2": {
+    "year_value" : 1770,
     "tile_map": [
-      [0, 1, 0, 0, 0],
-      [0, 0, 1, 0, 2],
+      [0, 0, 1, 0, 0],
+      [0, 1, 1, 0, 0],
       [0, 0, 0, 0, 2],
-      [1, 0, 0, 0, 0],
+      [0, 0, 0, 2, 2],
       [1, 0, 0, 0, 0]
     ],
     "object_map": [
-      [null, null, null, 8, null],
-      [null, 5, null, null, null],
-      [null, null, null, null, null],
-      [null, null, 6, null, null],
-      [7, null, null, null, 4]
+      [8, null, null, 8, null],
+      [null, 10, null, 6, null],
+      [6, 11, null, null, 5],
+      [null, 6, null, null, null],
+      [7, null, null, 6, null]
     ]
   },
   "level_3": {
+    "year_value" : 1775,
     "tile_map": [
       [0, 0, 1, 1, 0],
-      [0, 1, 1, 1, 0],
+      [0, 1, 1, 0, 0],
       [0, 0, 0, 0, 0],
       [2, 2, 0, 0, 0],
       [0, 2, 0, 0, 0]
     ],
     "object_map": [
-      [6, null, 6, 8, null],
-      [null, 10, null, null, 6],
-      [null, null, null, 11, null],
-      [6, null, 10, null, null],
-      [null, null, null, 6, 7]
+      [null, 8, null, null, 8],
+      [6, null, 4, 10, null],
+      [null, 5, null, null, 6],
+      [null, null, 6, null, null],
+      [null, 7, null, 6, null]
     ]
-    },
-    "level_4" : {
-      "tile_map": [
-        [0, 0, 1, 1, 0],
-        [0, 1, 1, 1, 0],
-        [0, 0, 0, 0, 0],
-        [2, 2, 0, 0, 0],
-        [0, 2, 0, 0, 0]
-      ],
-      "object_map": [
-        [6, null, 6, 8, null],
-        [null, 10, null, null, 6],
-        [null, null, null, null, null],
-        [6, null, 15, null, null],
-        [null, null, null, 6, 7]
-      ]
-    },
-    "level_5": {
-      "tile_map": [
-        [0, 0, 1, 1, 0],
-        [0, 1, 1, 1, 0],
-        [0, 0, 0, 0, 0],
-        [2, 2, 0, 0, 0],
-        [0, 2, 0, 0, 0]
-      ],
-      "object_map": [
-        [6, null, 6, 8, null],
-        [12, 10, null, null, 6],
-        [null, null, null, null, null],
-        [6, null, null, null, null],
-        [null, null, null, 6, 7]
-      ]
-    },
-    "level_6": {
-      "tile_map": [
-        [0, 0, 0, 0, 0],
-        [0, 1, 1, 1, 0],
-        [0, 0, 0, 0, 0],
-        [2, 2, 0, 0, 0],
-        [0, 2, 0, 0, 0]
-      ],
-      "object_map": [
-        [null, 13, null, null, null],
-        [null, 10, null, null, 6],
-        [6, null, null, 9, null],
-        [null, null, null, null, null],
-        [null, null, null, 6, 7]
-      ]
-    },
-    "level_7" : {
-      "tile_map": [
-        [0, 0, 1, 1, 0],
-        [0, 1, 1, 1, 0],
-        [0, 0, 0, 0, 0],
-        [2, 2, 0, 0, 0],
-        [0, 2, 0, 0, 0]
-      ],
-      "object_map": [
-        [null, null, 14, 8, null],
-        [null, null, null, null, null],
-        [null, null, null, null, null],
-        [6, null, null, null, null],
-        [null, null, null, 6, 7]
-      ]
-    }
+  },
+  "level_4": {
+    "year_value": 1775,
+    "tile_map": [
+      [0, 0, 0, 0, 0],
+      [1, 1, 0, 1, 1],
+      [0, 0, 0, 0, 0],
+      [2, 0, 0, 0, 2],
+      [0, 0, 0, 0, 0]
+    ],
+    "object_map": [
+      [8, null, null, null, 8],
+      [null, 5, 6, null, null],
+      [6, null, null, 15, 10],
+      [null, null, null, 6, null],
+      [null, 6, null, 7, null]
+    ]
+  },
+  "level_5": {
+    "year_value": 1776,
+    "tile_map": [
+      [0, 2, 0, 0, 1],
+      [0, 2, 0, 1, 1],
+      [0, 0, 0, 0, 0],
+      [0, 0, 1, 0, 0],
+      [2, 0, 0, 0, 0]
+    ],
+    "object_map": [
+      [8, null, 8, null, null],
+      [null, 6, null, 5, null],
+      [null, 10, null, 9, 6],
+      [null, null, 6, null, null],
+      [7, null, null, 6, null]
+    ]
+  },
+  "level_6": {
+    "year_value": 1781,
+    "tile_map": [
+      [0, 0, 0, 0, 0],
+      [0, 1, 0, 1, 0],
+      [0, 0, 2, 0, 0],
+      [2, 2, 0, 2, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "object_map": [
+      [null, 8, null, null, 8],
+      [5, null, 6, null, null],
+      [null, 10, null, 14, 6],
+      [null, null, null, 6, null],
+      [null, 6, null, null, 7]
+    ]
+  },
+  "level_7": {
+    "year_value": 1773,
+    "tile_map": [
+      [0, 1, 1, 0, 0],
+      [0, 1, 0, 0, 2],
+      [0, 0, 0, 2, 2],
+      [0, 0, 0, 0, 0],
+      [1, 0, 2, 0, 0]
+    ],
+    "object_map": [
+      [8, null, null, 8, null],
+      [null, 6, null, null, 5],
+      [6, null, null, 10, 6],
+      [null, null, 12, null, null],
+      [null, null, 6, 7, 6]
+    ]
+  }
   }
 }
