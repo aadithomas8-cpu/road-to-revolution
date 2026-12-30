@@ -9,7 +9,7 @@ class tile :
         self.tile_width = window_x // tile_x
         self.tile_height = window_y // tile_y
         tile_id = int(bg_image)
-        self.rect = pygame.Rect ( self.x_pos , self.y_pos , self.tile_width , self.tile_height )
+
         image_keys = {
             level_ids["ground"]: "dirt_image",
             level_ids["water"]: "water_image",
@@ -23,9 +23,13 @@ def map_object_image(object_id, comp_assets, level_ids):
     image_keys = {
         level_ids["locke"]: "locke_image",
         level_ids["washington"]: "washington_image",
+        level_ids["william"]: "william_image",
+        level_ids["attucks"]: "attucks_image",
         level_ids["building"]: "church_image",
+        level_ids["archery_hut"]: "archery_hut_image",
         level_ids["plant"]: "plant_image",
         level_ids["declaration_scrap"]: "scrap_image",
+        level_ids["banner"] : "banner_image"
     }
     if object_id not in image_keys:
         raise ValueError(f"Object ID {object_id} has no image mapping")
@@ -43,10 +47,11 @@ class decorations :
             level_ids["building"],
             level_ids["plant"],
             level_ids["declaration_scrap"],
+            level_ids["banner"]
         }
         if decor_id not in decoration_ids:
             raise ValueError(f"Decoration ID {decor_id} has no image mapping")
-        self.decor_image = map_object_image(decor_id, comp_assets, level_ids)
+        self.decor_image, self.rect = map_object_image(decor_id, comp_assets, level_ids)
 # Character Class
 class character :
     def __init__(self , x , y) :
@@ -62,9 +67,19 @@ class player(character):
         self.player_name = player_name
         self.character_img = comp_assets["player_image"]
 class npc(character):
-    def __init__(self, x, y, character_img, dialogue_assets, player_name=""):
+    def __init__(self, x, y, npc_img, dialogue_assets, level_ids, player_name="", comp_assets=None):
         super().__init__(x, y)
-        self.character_img = character_img
+        npc_id = int(npc_img)
+        image_keys = {
+            level_ids["locke"]: "locke_image",
+            level_ids["washington"]: "washington_image",
+            level_ids["william"]: "william_image",
+            level_ids["attucks"]: "attucks_image",
+        }
+        if npc_id not in image_keys:
+            raise ValueError(f"Object ID {npc_id} has no image mapping")
+        self.npc_img =  image_keys[npc_id]
+        self.character_img = comp_assets[self.npc_img] if comp_assets is not None else None
         self.dialogue = dialogue_assets
         self.convo_index = 0
         self.player_name = player_name
