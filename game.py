@@ -376,7 +376,7 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
                 music_index = (music_index + 1) % len(tracks)
                 menu.play_track(tracks,music_index)
             elif current == len(level_names):
-                await menu.end_game(screen)
+                return await menu.end_game(screen)
                 
         # Event Loop
         for event in events :
@@ -549,3 +549,4 @@ async def Game_Loop(screen, player_name, comp_assets, window_x, window_y) :
         pygame.display.flip ( )
         clock.tick ( 20 )
         await asyncio.sleep(0)
+    return False

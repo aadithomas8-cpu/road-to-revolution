@@ -10,8 +10,9 @@ def quit_game() :
     return
 async def end_game(screen):
     title_font = pygame.font.Font(None, 36)
+    message_font = pygame.font.Font(None, 24)
     button_font = pygame.font.Font(None, 28)
-    quit_rect = pygame.Rect(130, 230, 140, 50)
+    menu_rect = pygame.Rect(105, 250, 190, 50)
     track = ["Music/Brian_Gulland_-_Country_Gardens_(mp3.pm).ogg"]
     play_track(track, 0)
     while True:
@@ -27,15 +28,19 @@ async def end_game(screen):
                         int(event.x * screen.get_width()),
                         int(event.y * screen.get_height()),
                     )
-                if quit_rect.collidepoint(position):
-                    pygame.quit()
+                if menu_rect.collidepoint(position):
+                    return True
     
-        screen.fill ( (0 , 0 , 0) )
-        title = title_font.render("Road to Revolution", True, (255, 255, 255))
-        screen.blit(title, title.get_rect(center=(200, 90)))
-        pygame.draw.rect(screen, (106, 90, 205), quit_rect)
-        screen.blit(button_font.render("End Game", True, (255, 255, 255)),
-                    button_font.render("End Game", True, (255, 255, 255)).get_rect(center=quit_rect.center))
+        screen.fill((0, 0, 0))
+        title = title_font.render("Congratulations!", True, (255, 255, 255))
+        message = message_font.render(
+            "You collected every Declaration piece.", True, (255, 255, 255)
+        )
+        button = button_font.render("Back to Menu", True, (255, 255, 255))
+        screen.blit(title, title.get_rect(center=(200, 100)))
+        screen.blit(message, message.get_rect(center=(200, 170)))
+        pygame.draw.rect(screen, (106, 90, 205), menu_rect)
+        screen.blit(button, button.get_rect(center=menu_rect.center))
         pygame.display.flip ( )
         await asyncio.sleep(0)
 async def start_menu(screen) :
