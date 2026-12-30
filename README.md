@@ -47,6 +47,9 @@ automatically.
  - entities.py: 0% AI
  - loader.py: 0% AI
  - game.py: 20% AI (added more sprites using existing human-written format)
+ - main.py: 0% AI
+ - .gitignore: 0% AI
+ - publish.py: 100% AI
 
 ## Credits
 
