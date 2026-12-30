@@ -1,6 +1,11 @@
 import pygame
 import asyncio
 
+
+def play_track(tracks, index, fade_ms=500):
+        pygame.mixer.music.load(tracks[index])
+        pygame.mixer.music.play(loops=-1, fade_ms=fade_ms)
+
 def quit_game() :
     return
 
@@ -9,7 +14,8 @@ async def start_menu(screen) :
     button_font = pygame.font.Font(None, 28)
     play_rect = pygame.Rect(130, 140, 140, 50)
     quit_rect = pygame.Rect(130, 230, 140, 50)
-
+    track = ["Music/Brian_Gulland_-_Country_Gardens_(mp3.pm).ogg"]
+    play_track(track, 0)
     while True:
         events = pygame.event.get ( )
         for event in events :
