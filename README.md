@@ -2,7 +2,7 @@
 
 ## Play the game
 
-**[▶ Play Road to Revolution in your browser](https://aadithomas8-cpu.github.io/road-to-revolution/?v=5d3c3bea)**
+**[▶ Play Road to Revolution in your browser](https://aadithomas8-cpu.github.io/road-to-revolution/?v=56db87e22e0c)**
 
 No download, installation, or coding is needed. On the game page, select **Play Game**, enter a name, and press **Enter**.
 
@@ -28,13 +28,13 @@ The GitHub Pages workflow builds and publishes the browser version whenever chan
 
 ## Publish changes to GitHub
 
-Install and authenticate the GitHub CLI once with `gh auth login`, then publish
-your local changes with:
+Install and authenticate the GitHub CLI once with `gh auth login`. After editing
+files, run this from the project folder without making a separate local commit:
 
 ```bash
 python3 publish.py --message "Describe your update"
 ```
 
-The script publishes changed files to `main`; GitHub Actions then builds and
-deploys the website automatically. Update the play link above in this README
-when you want to change the link shown to visitors.
+The script publishes changed files to `main`, refreshes the README's
+cache-busting play link, and lets GitHub Actions deploy the website
+automatically.

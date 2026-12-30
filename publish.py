@@ -3,7 +3,7 @@ import base64
 import hashlib
 import json
 import os
-import stat
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -12,6 +12,10 @@ from pathlib import Path
 REPOSITORY = "aadithomas8-cpu/road-to-revolution"
 BRANCH = "main"
 COAUTHOR = "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+PLAY_LINK = re.compile(
+    r"(https://aadithomas8-cpu\.github\.io/road-to-revolution/)"
+    r"(?:\?v=[^)\s]+)?"
+)
 
 
 def run(command, *, input_text=None):
@@ -83,7 +87,22 @@ def git_blob_sha(content, object_format):
     return digest.hexdigest()
 
 
+def refresh_play_link(version):
+    readme = Path("README.md")
+    content = readme.read_text(encoding="utf-8")
+    updated, replacements = PLAY_LINK.subn(
+        rf"\1?v={version[:12]}",
+        content,
+        count=1,
+    )
+    if replacements != 1:
+        raise RuntimeError("Could not find the game link in README.md.")
+    if updated != content:
+        readme.write_text(updated, encoding="utf-8")
+
+
 def publish(message):
+    os.chdir(Path(__file__).resolve().parent)
     if run(["git", "branch", "--show-current"]).strip() != BRANCH:
         raise RuntimeError(f"Check out the local {BRANCH} branch before publishing.")
     run(["gh", "auth", "status"])
@@ -99,6 +118,8 @@ def publish(message):
     parent = gh_api(f"repos/{REPOSITORY}/git/commits/{parent_sha}")
     tree_sha = parent["tree"]["sha"]
     object_format = "sha256" if len(parent_sha) == 64 else "sha1"
+    refresh_play_link(parent_sha)
+    changes["README.md"] = "update"
     remote_tree = gh_api(
         f"repos/{REPOSITORY}/git/trees/{tree_sha}?recursive=1"
     )
