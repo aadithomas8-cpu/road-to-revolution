@@ -25,6 +25,10 @@ def map_object_image(object_id, comp_assets, level_ids):
         level_ids["washington"]: "washington_image",
         level_ids["william"]: "william_image",
         level_ids["attucks"]: "attucks_image",
+        level_ids["wheatley"]: "wheatley_image",
+        level_ids["formal_washington"]: "formal_washington_image",
+        level_ids["cornwallis"]: "cornwallis_image",
+        level_ids["bunker_soldier"]: "bunker_soldier_image",
         level_ids["building"]: "church_image",
         level_ids["archery_hut"]: "archery_hut_image",
         level_ids["plant"]: "plant_image",
@@ -51,7 +55,7 @@ class decorations :
         }
         if decor_id not in decoration_ids:
             raise ValueError(f"Decoration ID {decor_id} has no image mapping")
-        self.decor_image, self.rect = map_object_image(decor_id, comp_assets, level_ids)
+        self.decor_image = map_object_image(decor_id, comp_assets, level_ids)
 # Character Class
 class character :
     def __init__(self , x , y) :
@@ -75,6 +79,9 @@ class npc(character):
             level_ids["washington"]: "washington_image",
             level_ids["william"]: "william_image",
             level_ids["attucks"]: "attucks_image",
+            level_ids["wheatley"]: "wheatley_image",
+            level_ids["cornwallis"]: "cornwallis_image",
+            level_ids["bunker_soldier"]: "bunker_soldier_image",
         }
         if npc_id not in image_keys:
             raise ValueError(f"Object ID {npc_id} has no image mapping")
@@ -103,4 +110,3 @@ def text(screen, npc, title_font, body_font, player_name):
     pygame.draw.rect ( screen , (30 , 30 , 30) , banner_rect )
     screen.blit ( title_text , title_textRect )
     screen.blit ( body_text , body_textRect )
-    # return [title_text , title_textRect , body_text , body_textRect]

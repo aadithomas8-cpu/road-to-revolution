@@ -26,6 +26,9 @@ async def asset_compactor(assets):
             "William Franklin": text_assets["franklin_dialogue"],
             "William": text_assets["franklin_dialogue"],
             "Crispus Attucks": text_assets["attucks_dialogue"],
+            "Phillis Wheatley": text_assets["wheatley_dialogue"],
+            "Lord Cornwallis": text_assets["cornwallis_dialogue"],
+            "Colonist Soldier": text_assets["bunker_soldier_dialogue"],
         }
 
     window_width, window_height = data["window_settings"]["window_size"]
